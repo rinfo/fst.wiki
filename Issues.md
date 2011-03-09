@@ -17,6 +17,9 @@ När en myndighet kommer och vill använda FST ska det finnas ett enkelt sätt a
 Vi behöver ett separat system för att köra dessa FST-instanser på. Vi bör kunna få ett nytt från GleSYS. Hårdvarukraven är modesta.
 ### 3: Säkerhetskrav på systemet [Staffan]
 Räcker det med HTTPS + lösenord eller måste vi använda elegitimationer, två-faktorautentisiering eller liknande? Vi anser att HTTPS + lösenord räcker. Dock behöver vi ett cert.
+
+### xxx: Töm Google Code-projektet och hänvisa till GitHub istället
+
 ##Funktionalitet
 ### 4: Draftstöd
 En föreskrift bör per default vara markerad som draft och därmed inte finnas med i atom-feed eller vara åtkomlig utifrån över huvudtaget. Det bör även finnas möjlighet att sortera på draft status eller  i vart fall få fram alla föreskrifter som fortfarande är draft. Vid grundladdning (se nedan) bör importerade poster markeras som draft.

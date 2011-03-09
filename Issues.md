@@ -18,7 +18,7 @@ Vi behöver ett separat system för att köra dessa FST-instanser på. Vi bör k
 ### 3: Säkerhetskrav på systemet [Staffan]
 Räcker det med HTTPS + lösenord eller måste vi använda elegitimationer, två-faktorautentisiering eller liknande? Vi anser att HTTPS + lösenord räcker. Dock behöver vi ett cert.
 
-### xxx: Töm Google Code-projektet och hänvisa till GitHub istället
+### 23: Töm Google Code-projektet och hänvisa till GitHub istället
 
 ##Funktionalitet
 ### 4: Draftstöd

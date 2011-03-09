@@ -1,5 +1,5 @@
 ##Drift, administration, installation
-### 1: Installera ny instans
+### 1: Installera ny instans [Niklas]
 När en myndighet kommer och vill använda FST ska det finnas ett enkelt sätt att installera en ny instans av systemet. Bland annat måste följande variabler i setup.py sättas
 
 * RINFO_ORG_URI (ska vara en URI under http://rinfo.lagrummet.se/org/, tillhandahålls av projektet)

@@ -45,7 +45,7 @@ Atom-flödet bör stödja complete feeds. Ev kanske det bara ska stödja complet
 ### 13: Upphävanden
 Gränssnittet stödjer inte upphävning av tidigare föreskrifter (det måste vara möjligt att upphäva flera föreskrifter i grupp)
 ## Gränssnitt
-### 14: Hårdkodade templates
+### 14: Hårdkodade templates [Niklas]
 templates/index.html har ”Exempelmyndighetens författningssamling EXFS” hårdkodat. Kan finnas andra hårdkodningar också.
 ### 15: Formgivning
 Kan vi (ska vi?) härma lagrummets css (åtminstone för den publika delen)?

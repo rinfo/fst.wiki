@@ -24,4 +24,4 @@ Kör sedan detta:
 
 
 
-Vi måste hitta och dokumentera det lättaste sättet att göra detta i README. 
+Vi bör fundera över och sedan dokumentera det lättaste sättet att göra detta. 

@@ -42,6 +42,8 @@ Det måste gå att ange såväl kapitel som paragrafer när man skapar ett bemyn
 Det bör vara möjligt att på ett enkelt sätt ladda in en stor mängd data i systemet. Det finns redan nu stöd för att importera en fixture i JSON-format.
 ### 12: Complete feeds
 Atom-flödet bör stödja complete feeds. Ev kanske det bara ska stödja complete feeds, dvs att systemet inte behöver hålla reda på borttagna poster alls.
+### 24: Checksummor
+Anpassa Atom.flödets checksummeangivelser till senaste ID:n för link-extensions (`hash="md5:..."`).
 ### 13: Upphävanden
 Gränssnittet stödjer inte upphävning av tidigare föreskrifter (det måste vara möjligt att upphäva flera föreskrifter i grupp)
 ## Gränssnitt

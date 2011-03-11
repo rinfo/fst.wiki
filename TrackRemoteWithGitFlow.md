@@ -13,7 +13,7 @@ Som det nu gjorde vi så här för att komma igång med en lokal branch "develop
     $ cd fst
     $ git flow init # keep hitting return for default values
 
-Se till att dessa rader fnnns i projektets .git/config (om de inte redan finns):
+Se till att dessa rader finns i projektets .git/config (om de inte redan finns):
     [branch "develop"]
       remote = origin
       merge = refs/heads/develop

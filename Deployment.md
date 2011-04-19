@@ -36,7 +36,7 @@ Varje instans ligger i en underkatalog till `/opt/rinfo/fst/instances` och har n
 Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fiktiva författningssamling TESTFS.
 
 1. `cd /opt/rinfo/fst/instances`
-2. `git clone git://github.com/rinfo/fst.git testfs` 
+2. `git clone git://github.com/rinfo/fst.git testfs` _(Not: fram till att vissa anpassningar är mergeade till master-grenen måste du f.n. checka ut develop-grenen. Enklast genom att köra `git flow init` och sedan följa instruktioner i  [[TrackRemoteWithGitFlow]])_
 3. `cd testfs/fst_web`
 4. `cp demo_settings.py local_settings.py`
 5. Redigera local_settings.py

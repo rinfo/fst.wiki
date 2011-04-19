@@ -2,6 +2,8 @@ FST är primärt byggd för att driftas av rättsinformationsprojektet på en ce
 
 Eftersom FST ska användas av flera olika myndigheter ska det vara lätt att sätta upp nya instanser av systemet. Vad gäller konfiguration och innehåll (exv användardatabas, nyckelord och listor av bemyndiganden) är dessa helt isolerade från varandra, och de kan ha olika versioner av FST-kodbasen. De delar dock pythonmiljö.
 
+_Not: fst.wsgi och nödvändiga templateändringar för att servera en instans från en underkatalog är f.n. bara incheckade på develop-grenen._
+
 ## virtualenv 
 Pythonmiljön hanteras med `virtualenv` och `pip`. Ett virtualenv är uppsatt i `/opt/rinfo/fst`. Samma virtualenv används för samtliga instanser.
 

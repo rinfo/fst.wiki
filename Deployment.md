@@ -43,6 +43,7 @@ Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fi
 6. `python manage.py syncdb`
 7. `chmod -R o+rw database uploads` (så att apache kan skriva till databasen och upload-katalogen)
 8. Lägg till ny WSGIScriptAlias-rad i `/opt/rinfo/fst/fst.conf` 
+9. `sudo apachectl restart`
 
 ## Fabric 
 

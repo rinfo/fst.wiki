@@ -37,7 +37,7 @@ Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fi
 
 1. `cd /opt/rinfo/fst/instances`
 2. `git clone git://github.com/rinfo/fst.git testfs` 
-3. `cd fst_web`
+3. `cd testfs/fst_web`
 4. `cp demo_settings.py local_settings.py`
 5. Redigera local_settings.py
 6. `python manage.py syncdb`

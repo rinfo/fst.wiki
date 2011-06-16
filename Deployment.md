@@ -40,10 +40,11 @@ Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fi
 3. `cd testfs/fst_web`
 4. `cp demo_settings.py local_settings.py`
 5. Redigera local_settings.py
-6. `python manage.py syncdb`
-7. `chmod -R o+rw database uploads` (så att apache kan skriva till databasen och upload-katalogen)
-8. Lägg till ny WSGIScriptAlias-rad i `/opt/rinfo/fst/fst.conf` 
-9. `sudo apachectl restart`
+6. `python manage.py syncdb` 
+7. `python manage.py loaddata fs_doc/fixtures/examples_no_docs.json` (justera den ev i förväg)
+8. `chmod -R o+rw database uploads` (så att apache kan skriva till databasen och upload-katalogen)
+9. Lägg till ny WSGIScriptAlias-rad i `/opt/rinfo/fst/fst.conf` 
+10. `sudo apachectl restart`
 
 ## Fabric 
 

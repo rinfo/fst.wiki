@@ -36,12 +36,12 @@ Varje instans ligger i en underkatalog till `/opt/rinfo/fst/instances` och har n
 Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fiktiva författningssamling TESTFS.
 
 1. `cd /opt/rinfo/fst/instances`
-2. `git clone git://github.com/rinfo/fst.git testfs` _(Not: fram till att vissa anpassningar är mergeade till master-grenen måste du f.n. checka ut develop-grenen. Enklast genom att köra `git flow init` och sedan följa instruktioner i  [[TrackRemoteWithGitFlow]])_
+2. `git clone git://github.com/rinfo/fst.git testfs`
 3. `cd testfs/fst_web`
 4. `cp demo_settings.py local_settings.py`
 5. Redigera local_settings.py
-6. `python manage.py syncdb` 
-7. `python manage.py loaddata fs_doc/fixtures/examples_no_docs.json` (justera den ev i förväg)
+6. `python manage.py syncdb` (du behöver inte skapa någon superuser, görs i nästa steg)
+7. `python manage.py loaddata fs_doc/fixtures/example_no_docs.json` (skapar användare och rättigheter -- justera den ev i förväg)
 8. `chmod -R o+rw database uploads` (så att apache kan skriva till databasen och upload-katalogen)
 9. Lägg till ny WSGIScriptAlias-rad i `/opt/rinfo/fst/fst.conf` 
 10. `sudo apachectl restart`

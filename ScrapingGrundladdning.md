@@ -19,8 +19,8 @@ För att scrapa PDF-versioner av föreskrifter från en myndighets webbplats, ex
     more data/fffs/news/main.atom
     cp -r data/fffs /var/www/
     sudo cp -r data/fffs /var/www/
+    # testfall finns i ../ferenda/sources/tests/myndfskr/
     ./ferenda-build.py run_test fffs
-    git https://github.com/rinfo/fst.git
     git clone https://github.com/rinfo/fst.git
     cd fst/fst_web
     cp demo_settings.py local_settings.py

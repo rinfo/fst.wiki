@@ -45,6 +45,7 @@ Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fi
 8. `chmod -R o+rw database uploads` (så att apache kan skriva till databasen och upload-katalogen)
 9. Lägg till ny WSGIScriptAlias-rad i `/opt/rinfo/fst/fst.conf` 
 10. `sudo apachectl restart`
+11. Logga omgående in med admin respektive editor och byt lösenord för dessa två.
 
 ## Fabric 
 

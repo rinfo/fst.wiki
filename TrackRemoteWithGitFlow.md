@@ -9,7 +9,7 @@ https://github.com/nvie/gitflow/issues#issue/82
 Som det nu gjorde vi så här för att komma igång med en lokal branch "develop" som trackar remote:
 
 
-    $ git clone git://github.com/rinfo/fst.git # Clone repo using preferred protocol
+    $ git clone git@github.com:rinfo/fst.git # Clone repo using preferred protocol
     $ cd fst
     $ git flow init # keep hitting return for default values
 

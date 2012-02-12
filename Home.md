@@ -6,4 +6,4 @@ Welcome to the fst wiki!
 
 [[Deployment]]
 
-[[Fabric]]
+[[Fabric installation]]

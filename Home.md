@@ -2,8 +2,8 @@ Welcome to the fst wiki!
 
 [[DevelopmentPractises]]
 
-[[TrackRemoteWithGitFlow]]
-
 [[Deployment]]
+
+[[TrackRemoteWithGitFlow]]
 
 [[Fabric installation]]

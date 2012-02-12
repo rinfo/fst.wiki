@@ -2,10 +2,10 @@ FST är primärt byggd för att driftas av rättsinformationsprojektet på en ce
 
 Eftersom FST ska användas av flera olika myndigheter ska det vara lätt att sätta upp nya instanser av systemet. Vad gäller konfiguration och innehåll (exv användardatabas, nyckelord och listor av bemyndiganden) är dessa helt isolerade från varandra, och de kan ha olika versioner av FST-kodbasen. De delar dock pythonmiljö.
 
-_Not: fst.wsgi och nödvändiga templateändringar för att servera en instans från en underkatalog är f.n. bara incheckade på develop-grenen._
-
 ## virtualenv 
 Pythonmiljön hanteras med `virtualenv` och `pip`. Ett virtualenv är uppsatt i `/opt/rinfo/fst`. Samma virtualenv används för samtliga instanser.
+
+Detta innebär att samtliga myndigheter som använder FST i dagsläget har samma Python-version och samma uppsättning tredjepartsbibliotek. Myndigheter som har speciella behov skulle rent tekniskt kunna få sin egen virtualenv, men rättsinformationsprojektet stöder för närvarande inte det i sin driftmiljö.
 
 ## mod_wsgi
 FST körs via mod_wsgi i driftmiljön. Följande är en minimal apachekonfiguration för att köra godtyckligt antal FST-instanser (lägg bara till nya WSGIScriptAlias-direktiv):
@@ -22,7 +22,7 @@ Notera att varje instans serveras från en underkatalog i URL-namnrymden. Domsto
 
 ## Konfiguration av instans 
 
-Varje instans av systemet körs som en separat wsgi-applikation, och körs från en egen kopia av kodbasen (disk är billigt) som är utcheckad direkt från github. Detta bör göra det enkelt att hålla alla instanser up-to-date med den senaste releasade kodbasen (på master-branchen),  samtidigt som man för enskilda instanser kan tracka develop-branchen eller t.o.m. göra lokala ändringar (som helst bör redigeras i en feature-branch och sedan mergeas in till develop-branchen).
+Varje instans av systemet körs som en separat wsgi-applikation, och körs från en egen kopia av kodbasen (disk är billigt) som är utcheckad direkt från github. Detta gör det enkelt att hålla alla instanser up-to-date med den senaste releasade kodbasen (på master-branchen). Samtidigt kan enskilda instanser vid behov tracka develop-branchen eller t.o.m. göra lokala ändringar (som helst bör redigeras i en feature-branch och sedan mergeas in till develop-branchen).
 
 Varje instans ligger i en underkatalog till `/opt/rinfo/fst/instances` och har namn efter myndighetens aktuella författningssamling. Exempel för Domstolsverket / DVFS
 

@@ -3,9 +3,9 @@ FST är primärt byggd för att driftas av rättsinformationsprojektet på en ce
 Eftersom FST ska användas av flera olika myndigheter ska det vara lätt att sätta upp nya instanser av systemet. Vad gäller konfiguration och innehåll (exv användardatabas, nyckelord och listor av bemyndiganden) är dessa helt isolerade från varandra, och de kan ha olika versioner av FST-kodbasen. De delar dock pythonmiljö.
 
 ## virtualenv 
-Pythonmiljön hanteras med `virtualenv` och `pip`. Ett virtualenv är uppsatt i `/opt/rinfo/fst`. Samma virtualenv används för samtliga instanser.
+Pythonmiljön hanteras med `virtualenv` (http://www.virtualenv.org) och `pip` (http://www.pip-installer.org/). Samma Python-version används för samtliga instanser (för närvarande 2.6 men inom kort sker en uppgradering till 2.7). En gemensam virtualenv är uppsatt i `/opt/rinfo/fst` och används för samtliga instanser som ej anger något annat.
 
-Detta innebär att samtliga myndigheter som använder FST i dagsläget har samma Python-version och samma uppsättning tredjepartsbibliotek. Myndigheter som har speciella behov skulle rent tekniskt kunna få sin egen virtualenv, men rättsinformationsprojektet stöder för närvarande inte det i sin driftmiljö.
+Myndigheter med speciella behov (t ex en annorlunda version av Django eller speciella tredjepartsbibliotek) kan lösa detta genom att installera sin egen virtualenv. Rättsinformationsprojektet har dock för närvarande begränsade möjligheter att ge support för sådana lösningar.
 
 ## mod_wsgi
 FST körs via mod_wsgi i driftmiljön. Följande är en minimal apachekonfiguration för att köra godtyckligt antal FST-instanser (lägg bara till nya WSGIScriptAlias-direktiv):

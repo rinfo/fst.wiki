@@ -30,7 +30,7 @@ Varje instans ligger i en underkatalog till `/opt/rinfo/fst/instances` och har n
 (fst)rinfo@rinfo-fst:/opt/rinfo/fst/instances$ git clone git://github.com/rinfo/fst.git dvfs
 ```
 
-(Om du kommer vilja göra lokala ändringar och checka in dessa, se [[TrackRemoteWithGitFlow]])
+(För att checka in eventuella lokala ändringar på GitHub, se [[TrackRemoteWithGitFlow]])
 
 ## Uppsättning av instans
 Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fiktiva författningssamling TESTFS.

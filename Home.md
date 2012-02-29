@@ -1,4 +1,4 @@
-Below is a listing of the most important technical documentation for FST (Föreskriftshantering som tjänst). 
+Some important technical documentation is listed below.
 
 ## Modifying and/or extending the code
 

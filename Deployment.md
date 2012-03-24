@@ -25,7 +25,7 @@ Notera att varje instans serveras från en underkatalog i URL-namnrymden. Domsto
 
 Varje instans av FST ligger i en underkatalog till `/opt/rinfo/fst/instances` och har namn efter myndighetens aktuella författningssamling. Exempel för Domstolsverket / DVFS
 
-Verktyget [[Fabric]] användas för att enkelt att sätta upp en ny instans av FST på det centrala systemet med ett enkelt kommando. 
+Verktyget [[Fabric Installation]] användas för att enkelt att sätta upp en ny instans av FST på det centrala systemet med ett enkelt kommando. 
 
 Varje instans är en separat wsgi-applikation och innehåller en egen kopia av kodbasen. Koden checkas intialt ut från github via ett Fabric-script. Detta gör det enkelt att hålla sig up-to-date med den senaste officiella releasen (på Github:s master-branch). Samtidigt kan enskilda instanser vid behov tracka develop-branchen eller t.o.m. göra lokala ändringar (som då bör redigeras i egna feature-branches).
 

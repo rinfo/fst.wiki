@@ -3,50 +3,30 @@ FST är primärt byggd för att driftas av rättsinformationsprojektet på en ce
 Eftersom FST ska användas av flera olika myndigheter ska det vara lätt att sätta upp nya instanser av systemet. Vad gäller konfiguration och innehåll (exv användardatabas, nyckelord och listor av bemyndiganden) är dessa helt isolerade från varandra, och de kan ha olika versioner av FST-kodbasen. De delar dock pythonmiljö.
 
 ## virtualenv 
-Pythonmiljön hanteras med `virtualenv` (http://www.virtualenv.org) och `pip` (http://www.pip-installer.org/). Samma Python-version används för samtliga instanser (för närvarande 2.6 men inom kort sker en uppgradering till 2.7). En gemensam virtualenv är uppsatt i `/opt/rinfo/fst` och används för samtliga instanser som ej anger något annat.
+Pythonmiljön hanteras med `virtualenv` (http://www.virtualenv.org) och `pip` (http://www.pip-installer.org/). Samma Python-version används för samtliga instanser (Python 2.7). En gemensam virtualenv är uppsatt i `/opt/rinfo/fst` och används för samtliga instanser som ej anger något annat.
 
-Myndigheter med speciella behov (t ex en annorlunda version av Django eller speciella tredjepartsbibliotek) kan lösa detta genom att installera sin egen virtualenv. Rättsinformationsprojektet har dock för närvarande begränsade möjligheter att ge support för sådana lösningar.
+Myndigheter med speciella behov (t ex en annorlunda version av Django eller speciella tredjepartsbibliotek) kan lösa detta genom att installera och köra i en egen virtualenv. Rättsinformationsprojektet har dock för närvarande begränsade möjligheter att ge support för sådana lösningar.
 
 ## mod_wsgi
-FST körs via mod_wsgi i driftmiljön. Följande är en minimal apachekonfiguration för att köra godtyckligt antal FST-instanser (lägg bara till nya WSGIScriptAlias-direktiv):
+FST körs via mod_wsgi i driftmiljön. Följande är ett exempel på minimal konfigurationsfil för att köra godtyckligt antal FST-instanser (lägg till ett WSGIScriptAlias-direktiv för varje ny instans):
 
 ```
-WSGIPythonHome /opt/rinfo/fst
-WSGIScriptAlias /dvfs /opt/rinfo/fst/instances/dvfs/fst.wsgi
-Alias /media/ /opt/rinfo/fst/lib/python2.6/site-packages/django/contrib/admin/media/
+WSGIScriptAlias /exfs      /opt/rinfo/fst/instances/exfs/wsgi.py
+
+# Path to admin static files. This lias only works for Django 1.4. 
+Alias /static/admin/ /opt/rinfo/fst/venv-default/lib/python2.7/site-packages/django/contrib/admin/static/admin/
+
 ```
+Notera att varje instans serveras från en underkatalog i URL-namnrymden. Domstolsverkets instans finns t ex på `http://fst.lagrummet.se/dvfs/`. Template-kod kan INTE anta att djangoapplikationen alltid serveras från roten. Använd istället template-taggen `[url](http://docs.djangoproject.com/en/dev/ref/templates/builtins/#url)`.
 
-Notera att varje instans serveras från en underkatalog i URL-namnrymden. Domstolsverkets instans finns alltså på `http://fst.lagrummet.se/dvfs/`. Templatekod ska därför inte anta att djangoapplikationen alltid serveras från roten. Templatetaggen `[url](http://docs.djangoproject.com/en/dev/ref/templates/builtins/#url)` kan användas för detta.
-
-`fst.wsgi` är ett minimalt wsgi-script som innehåller det nödvändigaste för att koppla ihop mod_wsgi och en djangoapp.
+`wsgi.py` är ett minimalt wsgi-script som innehåller det nödvändigaste för att koppla ihop mod_wsgi och en djangoapp. Varje instans har ett eget sådant script, normalt behöver default-värdena inte ändras.
 
 ## Konfiguration av instans 
 
-Varje instans av systemet körs som en separat wsgi-applikation, och körs från en egen kopia av kodbasen (disk är billigt) som är utcheckad direkt från github. Detta gör det enkelt att hålla alla instanser up-to-date med den senaste releasade kodbasen (på master-branchen). Samtidigt kan enskilda instanser vid behov tracka develop-branchen eller t.o.m. göra lokala ändringar (som helst bör redigeras i en feature-branch och sedan mergeas in till develop-branchen).
+Varje instans av FST ligger i en underkatalog till `/opt/rinfo/fst/instances` och har namn efter myndighetens aktuella författningssamling. Exempel för Domstolsverket / DVFS
 
-Varje instans ligger i en underkatalog till `/opt/rinfo/fst/instances` och har namn efter myndighetens aktuella författningssamling. Exempel för Domstolsverket / DVFS
+Verktyget [[Fabric]] användas för att enkelt att sätta upp en ny instans av FST på det centrala systemet med ett enkelt kommando. 
 
-```
-(fst)rinfo@rinfo-fst:/opt/rinfo/fst/instances$ git clone git://github.com/rinfo/fst.git dvfs
-```
+Varje instans är en separat wsgi-applikation och innehåller en egen kopia av kodbasen. Koden checkas intialt ut från github via ett Fabric-script. Detta gör det enkelt att hålla sig up-to-date med den senaste officiella releasen (på Github:s master-branch). Samtidigt kan enskilda instanser vid behov tracka develop-branchen eller t.o.m. göra lokala ändringar (som då bör redigeras i egna feature-branches).
 
-(För att checka in eventuella lokala ändringar på GitHub, se [[TrackRemoteWithGitFlow]])
-
-## Uppsättning av instans
-Vi antar att vi sätter upp en instans för den fiktiva Testmyndighetens lika fiktiva författningssamling TESTFS.
-
-1. `cd /opt/rinfo/fst/instances`
-2. `git clone git://github.com/rinfo/fst.git testfs`
-3. `cd testfs/fst_web`
-4. `cp demo_settings.py local_settings.py`
-5. Redigera local_settings.py
-6. `python manage.py syncdb` (du behöver inte skapa någon superuser, görs i nästa steg)
-7. `python manage.py loaddata fs_doc/fixtures/example_no_docs.json` (skapa användare och rättigheter -- justera vid behov filen i förväg)
-8. `chmod -R o+rw database uploads logs` (ge apache rättigheter att spara data och filer)
-9. Lägg till ny WSGIScriptAlias-rad i `/opt/rinfo/fst/fst.conf` 
-10. `sudo apachectl restart`
-11. Logga omgående in med admin respektive editor och byt lösenord för dessa två.
-
-## Fabric 
-
-Längre fram ska fabric användas för att göra det enkelt att sätta upp en ny instans av FST på det centrala systemet med ett enkelt kommando. 
+De som har behov av att att arbeta med lokala ändringar på GitHub, bör först läsa [[TrackRemoteWithGitFlow]]).

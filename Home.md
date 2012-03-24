@@ -1,4 +1,6 @@
-Some important technical documentation is listed below.
+_Note that code, code comments and commit messages are in English. From a technical perspective, this makes FST part of a larger Open Source community. However, since the primary users are Swedish Government agencies, all issues used for tracking bugs and ongoing development are in Swedish (see [[https://github.com/rinfo/fst/issues]])._
+
+The most important technical documentation is summarized below.
 
 ## Modifying and/or extending the code
 
@@ -15,6 +17,3 @@ Some important technical documentation is listed below.
 ## Initial pre-loading of documents (optional)
 
 [[ScrapingGrundladdning]]
-
-
-_Note that all code, code comments and commit messages are in English. From a technical perspective, this makes an Open Source project part of a larger community. However, the primary users are Swedish Government agencies, so we decided to write the issues (see [[https://github.com/rinfo/fst/issues]]) used for tracking bugs and ongoing development in Swedish. Hopefully this makes the project more transparent for some non-technical users._

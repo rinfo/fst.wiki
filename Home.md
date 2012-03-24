@@ -1,4 +1,4 @@
-_Note that code, code comments and commit messages are all in English. However, since the initial users are Swedish Government agencies, the issues ([[https://github.com/rinfo/fst/issues]]) for tracking bugs and ongoing development are written in Swedish._
+_Note that code, code comments and commit messages are all in English. However, since the initial users were Swedish Government agencies, issues ([[https://github.com/rinfo/fst/issues]]) for tracking bugs and ongoing development are currently in Swedish._
 
 The most important technical documentation is summarized below.
 

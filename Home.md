@@ -1,4 +1,4 @@
-_Note that code, code comments and commit messages are in English. From a technical perspective, this makes FST part of a larger Open Source community. However, since the primary users are Swedish Government agencies, all issues used for tracking bugs and ongoing development are in Swedish (see [[https://github.com/rinfo/fst/issues]])._
+_Note that code, code comments and commit messages are in English. However, since the primary users are Swedish Government agencies, all issues used for tracking bugs and ongoing development are in Swedish (see [[https://github.com/rinfo/fst/issues]])._
 
 The most important technical documentation is summarized below.
 

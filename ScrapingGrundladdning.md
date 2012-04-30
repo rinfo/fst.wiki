@@ -6,21 +6,21 @@ För att scrapa PDF-versioner av föreskrifter från en myndighets webbplats, ex
     ./ferenda-setup.py fffs
     ./ferenda-setup.py -force fffs
     cd fffs
-    ./ferenda-build.py enable ferenda.sources.MyndFskr.FFFS
+    ./ferenda-build.py ferenda.sources.MyndFskr.FFFS enable
     cat ferenda.ini 
-    ./ferenda-build.py download_everything fffs
+    ./ferenda-build.py fffs download_everything
     ls -lR data/
-    ./ferenda-build.py parse_all fffs
+    ./ferenda-build.py fffs parse_all
     more data/fffs/distilled/2011/37.rdf 
     cat data/fffs/downloaded/2011/44.snippet.html 
     more data/fffs/parsed/2011/44.xhtml 
     # Lägg till "uri=http://localhost/" i ferenda.ini innan detta steg
-    ./ferenda-build.py news fffs
+    ./ferenda-build.py fffs news
     more data/fffs/news/main.atom
     cp -r data/fffs /var/www/
     sudo cp -r data/fffs /var/www/
     # testfall finns i ../ferenda/sources/tests/myndfskr/
-    ./ferenda-build.py run_test fffs
+    ./ferenda-build.py fffs run_test
     git clone https://github.com/rinfo/fst.git
     cd fst/fst_web
     cp demo_settings.py local_settings.py

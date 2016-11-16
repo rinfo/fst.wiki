@@ -12,8 +12,6 @@ Work takes place in the `develop` branch. Stable releases are merged to `master`
 
 This is the default setup used by [Git Flow](https://github.com/nvie/gitflow), which we use for development. Gitflow is not a requirement, it's just a simple tool to make the preferred kind of workflow easier.
 
-Note that you must set up your clone to track remotes for git flow to function properly. See [[TrackRemoteWithGitFlow]] for details.
-
 ### Release Names (Tags)
 
 Follow the [Semantic Versioning](http://semver.org/) conventions.

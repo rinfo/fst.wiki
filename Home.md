@@ -1,20 +1,26 @@
-_Note that code, code comments and commit messages are all in English. However, since the primary users are Swedish Government agencies, all issues ([[https://github.com/rinfo/fst/issues]]) for tracking bugs and ongoing development are currently in Swedish._
+##Technical background##
+FST is a web service for publishing legal documents and associated metadata. It was developed for Swedish Goverment agencies who want to publish important legal documents as Open Data. 
 
-_The most important technical documentation is summarized below._
+FST is an easy and reusable way to publish Swedish legal documents and up-to-date, high-quality information about them. It was designed to complement existing IT solutions: agency users simply upload existing documents and enter metadata via a simple web interface. This information is automatically transformed to a well-defined structured format and published as a standard newsfeed.
 
-## Modifying and/or extending the code
+The technical specifications behind FST can be found here: http://dev.lagrummet.se/dokumentation/#specifikationer (text in Swedish). In particular, the rich information model ([begreppsmodellen för svenska rättsinformationspublikationer](http://dev.lagrummet.se/dokumentation/model.pdf)), [use of newsfeeds for publishing](http://dev.lagrummet.se/dokumentation/system/atom-insamling.pdf) and [principles of persistent URI creation](http://dev.lagrummet.se/dokumentation/system/uri-principer.pdf) are the technical foundation of FST. 
 
-[[DevelopmentPractises]]
+_Note! Parts of the non-technical project documentation of [Rättsinformationsprojektet](http://dev.lagrummet.se/dokumentation) may be outdated._
 
-[[TrackRemoteWithGitFlow]]
+##FST development##
 
-## Creating a new instance of FST for your organization
+FST is implemented using the web framework [Django](https://www.djangoproject.com/), a proven Open Source framework with a strong community and excellent documentation. 
 
-[[Deployment]]
+Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) will help you understand how the code works. In particular, pay attention to the parts about the [Django admin interface](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/).
 
-[[Fabric installation]]
+[[Install FST on development machine |Install on development machine]]
 
-## Initial pre-loading of documents (optional)
+[[Server installation FST]]
 
-[[ScrapingGrundladdning]]
+##Deployment and customization##
 
+_Note! The current release of FST does not have detailed documentation for production use._
+
+[[Database administration]]
+
+[[Configuration files]]

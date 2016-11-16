@@ -178,9 +178,9 @@ This may be a good time to backup your server.
 
 1\. Fetch the latest version of FST from Github
 
-_Currently the latest version is the develop branch of https://github.com/kamidev/autobuild_fst.git. This will change in later versions of this document._
+_Currently the latest version is the develop branch. This will change in later versions of this document._
 
-> export FST_REPO=https://github.com/kamidev/autobuild_fst.git
+> export FST_REPO=https://github.com/rinfo/fst.git
 
 > git clone $FST_REPO fst
 

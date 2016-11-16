@@ -1,4 +1,4 @@
-_NOTE! This procedure has not been updated in a while and is deprecated. The general idea is sound, though._
+_NOTE! This procedure has not been updated in a while and is deprecated. In particular, the script 'importfeed.py' is not up-to-date._
 
 
 För att scrapa PDF-versioner av föreskrifter från en myndighets webbplats, extrahera grundläggande metadata från PDF:erna, konstruera ett Atom-feed för PDF+RDF, samt importera detta till FST:

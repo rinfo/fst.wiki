@@ -30,8 +30,10 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postg
 ### Part A - Setup server login###
 
 
-This part describes how to configure secure SSH access to a new server. 
+This part describes how to configure secure SSH access to our server. 
 
+The goal is to create a new user, 'fst', with all necessary permissions to run our service.
+Once we have our new user, root login should be disabled for security reasons. 
 
 1\. Check your root login
 
@@ -47,7 +49,7 @@ If this is your first login, you will see something like this.
 Answer yes. Then change your root password.
 
 
-2\. Create a new user
+2\. Create the 'fst' user
 
 Login as root again
 

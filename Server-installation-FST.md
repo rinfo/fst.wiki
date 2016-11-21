@@ -130,8 +130,8 @@ Tested distributions are Ubuntu 16.04 TLS and CentOS 7.2.
 
 1\. Install Python 3, virtualenv and virtualenvwrapper
 
-If your server operatings system is Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
-if it is CentOS, do [like this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2).
+If your server is running Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
+For CentOS, follow [this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2) instead.
 
 2\. Create a virtualenv for FST named 'fst'.
 

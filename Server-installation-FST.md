@@ -1,7 +1,6 @@
 _This guide describes how to install FST on a public server. At the end, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate._
 
-_NOTE! Before installing FST on a public server, make sure you feel comfortable installing and 
-running FST on your own machine. Use the guide [[Install on development machine]] to get started._
+_NOTE! Before installing FST on a public server, you may want to experiment with FST on a local workstation or laptop. In that case, use the guide [[Install on development machine]] to get started._
 
 
 ###### CONTENT OF THIS GUIDE ######

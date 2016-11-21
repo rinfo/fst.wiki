@@ -122,9 +122,9 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 
 ### Part B - Install server prerequisites###
 
-In part A, you created the 'fst' user. From now on, you should always log in to your server as 'fst'. 
+**In part A, you created the 'fst' user. From now on, always log in to your server as 'fst'.**
 
-This part describes some necessary steps before you can install FST on your server. 
+This part describes how to prepare your server for installing FST. 
 
 
 1\. Install Python 3, virtualenv and virtualenvwrapper

@@ -124,18 +124,14 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 
 **In part A, you created the 'fst' user. From now on, always log in to your server as 'fst'.**
 
-This part describes how to prepare your server for installing FST. 
+This part describes how to prepare your Linux server for installing FST. 
+Tested distrubutions are Ubuntu 16.04 TLS and CentOS 7.2. 
 
 
 1\. Install Python 3, virtualenv and virtualenvwrapper
 
-Follow the instructions for CentOS or Ubuntu:
-
-
-[[Installing Python 3 on CentOS 7.2]]
-
-[[Installing Python 3 on Ubuntu 16.04 TLS]]
-
+For Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
+For CentOS, you should instead do [like this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2).
 
 2\. Create a virtualenv for FST named 'fst'.
 

@@ -125,13 +125,13 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 **In part A, you created the 'fst' user. From now on, always log in to your server as 'fst'.**
 
 This part describes how to prepare your Linux server for installing FST. 
-Tested distrubutions are Ubuntu 16.04 TLS and CentOS 7.2. 
+Tested distributions are Ubuntu 16.04 TLS and CentOS 7.2. 
 
 
 1\. Install Python 3, virtualenv and virtualenvwrapper
 
-For Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
-For CentOS, you should instead do [like this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2).
+If your server operatings system is Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
+if it is CentOS, do [like this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2).
 
 2\. Create a virtualenv for FST named 'fst'.
 
@@ -142,7 +142,7 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 3\. How to use your virtualenv
 
-Note! The rest of this guide assume that you install Django and FST inside a virtualenv. 
+Note! The rest of this guide assume that you installed Django and FST inside a virtualenv. 
 Commands from the terminal will not work as expected unless you do.
 
 Type 'workon NAME_OF_ENV' in the terminal to enter your virtualenv.

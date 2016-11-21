@@ -128,16 +128,14 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 
 ### Part B - Install server prerequisites###
 
-_Note that there is a separate guide if you want to [[Install on development machine]]._
+This part describes initial installation on a server. 
+After this part, the server will be ready to install the FST service.
 
-This part describes server installation. 
-
-Root login should be disabled for security reasons. 
-Make sure you always login to your server as the 'fst' user! 
+In part A, you created the 'fst' user. 
+For the rest of this guide, always login to the server as 'fst' 
 
 
 1\. Install Python 3, virtualenv and virtualenvwrapper
-
 
 Follow the instructions for CentOS or Ubuntu:
 

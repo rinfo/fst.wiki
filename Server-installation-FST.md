@@ -172,6 +172,12 @@ This may be a good time to backup your server.
 
 ### Part C - Install latest version of FST ###
 
+**Make sure you are logged in to your server as 'fst'.**
+
+This part describes how to install FST for the first time.
+
+
+
 1\. Fetch the latest version of FST from Github
 
 _Currently the latest version is the develop branch. This will change in later versions of this document._
@@ -183,7 +189,6 @@ _Currently the latest version is the develop branch. This will change in later v
 > cd fst
 
 > git checkout develop  
-
 
 2\. Install dependencies.
 

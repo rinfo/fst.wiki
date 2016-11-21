@@ -230,6 +230,7 @@ All tests should pass.
 1\. Install FST demo database
 
 > cd ~/fst; workon fst
+
 > ./deploy/reset_testdb.sh
 
 There should be no error messages. 

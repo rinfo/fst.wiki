@@ -24,10 +24,10 @@ We found these online installation tutorials useful during the initial testing: 
 ### Part A - Setup server login###
 
 
-This part describes how to configure secure SSH access to our server. 
+This part describes how to configure secure SSH access to our server. The goal is to create a new user, 'fst', with all necessary permissions to run FST. Root login will be disabled for security reasons. 
 
-The goal is to create a new user, 'fst', with all necessary permissions to run our service. 
-When installing or supporting FST, you should always login as this user. At the end of this part, we will disable root login for security reasons. 
+After this part is finished, you should always login as the 'fst' user when working on your server.
+
 
 1\. Check your root login
 

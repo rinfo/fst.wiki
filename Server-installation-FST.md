@@ -1,6 +1,6 @@
 This guide describes how to install FST on a public server. At the end, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate.
 
-_NOTE! Before installing FST on a public server, you may want to experiment with FST on a local workstation or laptop. In that case, use the guide [[Install on development machine]] to get started._
+_NOTE! Before installing FST on a public server, you may want to experiment with FST on a local workstation or laptop. The guide [[Install on development machine]] describes how you do that._
 
 
 ###### CONTENT OF THIS GUIDE ######
@@ -16,14 +16,9 @@ _NOTE! Before installing FST on a public server, you may want to experiment with
 
 ### Intro ###
 
-FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Tested operating systems are Ubuntu 16.0.4 LST and CentOS 7.2.
+FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Tested operating systems are Ubuntu 16.0.4 LST and CentOS 7.2. 
 
-
-These online installation tutorials have been useful and sometimes go into more detail: 
-
-https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7. 
-
-https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04
+We found these online installation tutorials useful during the initial testing: [Digital Ocean Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7) and [Digital Ocean CentOS guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04).
 
 
 ### Part A - Setup server login###

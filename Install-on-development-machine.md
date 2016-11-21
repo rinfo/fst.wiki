@@ -2,7 +2,7 @@ You can work on FST development using any reasonably modern Windows, MacOS or Li
 
 Follow these steps:
 
-1\. Install prequisites
+1\. Install prequisites on your workstation or laptop.
 
 [Linux](https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST/#part-b---install-prerequisites), [MacOS](http://cheng.logdown.com/posts/2016/08/12/install-python3-and-virtualenv-on-mac) or [Windows](http://timmyreilly.azurewebsites.net/python-pip-virtualenv-installation-on-windows/)
 

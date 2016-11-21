@@ -8,7 +8,7 @@ running FST on your own machine. Use the guide [[Install on development machine]
 
 -  Intro
 - A [Setup server login](#part-a---setup-server-login)
-- B [Install prerequisites](#part-b---install-prerequisites)
+- B [Install server prerequisites](#part-b---install-server-prerequisites)
 - C [Install latest version of FST](#part-c---install-latest-version-of-fst)
 - D [Install demo database and run tests](#part-d---install-demo-database-and-run-tests)
 - E [Configure webserver and webproxy](#part-e---configure-webserver-and-webproxy)
@@ -32,8 +32,8 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postg
 
 This part describes how to configure secure SSH access to our server. 
 
-The goal is to create a new user, 'fst', with all necessary permissions to run our service.
-Once we have our new user, root login should be disabled for security reasons. 
+The goal is to create a new user, 'fst', with all necessary permissions to run our service. 
+When installing or supporting FST, you should always login as this user. At the end of this part, we will disable root login for security reasons. 
 
 1\. Check your root login
 
@@ -126,7 +126,15 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
 
-### Part B - Install prerequisites ###
+### Part B - Install server prerequisites###
+
+_Note that there is a separate guide if you want to [[Install on development machine]]._
+
+This part describes server installation. 
+
+Root login should be disabled for security reasons. 
+Make sure you always login to your server as the 'fst' user! 
+
 
 1\. Install Python 3, virtualenv and virtualenvwrapper
 

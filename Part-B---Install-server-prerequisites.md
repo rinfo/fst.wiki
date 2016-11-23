@@ -16,7 +16,9 @@ For CentOS, follow [this](https://github.com/rinfo/fst/wiki/Installing-Python-3-
 
 A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is highly recommended for Python applications. 
 
-> mkvirtualenv fst
+<pre>
+mkvirtualenv fst
+</pre>
 
 3\. Learn how to use your virtualenv
 
@@ -28,21 +30,17 @@ Your app will now use a separate python with it's own libraries.
 The prompt automatically changes to display the name of the virtualenv. 
 
 
-> [fst@fst-server ~]$ workon fst
-
-> (fst) [fst@fst-server ~]$ python
-
-> Python 3.5.2 
-
-
+<pre>
+[fst@fst-server ~]$ workon fst
+(fst) [fst@fst-server ~]$ python
+Python 3.5.2
+</pre>
 Type 'deactivate' to exit your virtualenv.
-
-> (fst) [fst@fst-server ~]$ deactivate
-
-> [fst@fst-server ~]$ python
-
+<pre>
+(fst) [fst@fst-server ~]$ deactivate
+[fst@fst-server ~]$ python
 > Python 2.7.5
-
+</pre>
 
 You have now installed all prerequisites. 
 This may be a good time to backup your server.

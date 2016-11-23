@@ -7,7 +7,7 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 
 ###### CONTENT OF THIS GUIDE ######
 
-- [Part A - Setup secure serverlogin](https://github.com/rinfo/fst/wiki/Part-A----Setup-server-login)
+- [Part A - Setup secure server login](https://github.com/rinfo/fst/wiki/Part-A----Setup-server-login)
 - [Part B - Install server prerequisites](https://github.com/rinfo/fst/wiki/Part-B---Install-server-prerequisites)
 - [Part C - Install latest version of FST](https://github.com/rinfo/fst/wiki/Part-C---Install-latest-version-of-FST)
 - [Part D - Install demo database and run tests](https://github.com/rinfo/fst/wiki/Part-D---Install-demo-database-and-run-tests)

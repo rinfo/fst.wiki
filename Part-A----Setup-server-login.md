@@ -25,7 +25,9 @@ Answer yes. Then change your root password.
 
 Login as root again
 
+<pre>
 > ssh root@IP-OF-SERVER
+</pre>
 
 The commands for adding users are slightly different on Ubuntu and CentOS.
 

@@ -2,17 +2,21 @@ This part describes how to configure secure SSH access to your server. The goal 
 
 After this part is finished, you should always login as user 'fst' when working on your server.
 
-https://github.com/rinfo/fst/wiki/_new
+
 1\. Check your root login
 
+<pre>
 > ssh root@IP-OF-SERVER
+</pre>
 
 If this is your first login, you will see something like this.
 
+<pre>
 > The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
 > ECDSA key fingerprint is
 > 79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
 > Are you sure you want to continue connecting (yes/no)?
+</pre>
 
 Answer yes. Then change your root password.
 

@@ -106,13 +106,11 @@ logout
 
 5\. Check your logins
 
-Root login is insecure and should be disabled.
-
-This should fail!
+Root login is insecure and should be disabled. This should fail!
 <pre>
 ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 </pre>
-This should work
+Always use the 'fst' user to login. This should work.
 <pre>
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>

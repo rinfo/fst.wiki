@@ -1,15 +1,23 @@
 This part describes how to configure secure SSH access to your server. The goal is to create a new user, 'fst', with all necessary permissions to run FST. Root login will be disabled for security reasons. 
 
-After this part is finished, you should always login as user 'fst' when working on your server.
+**After this part is finished, you will always login to your server as 'fst'**
 
+1\. Make sure you have these things before you start
 
-1\. Check that you can login as root from your local machine
+- The ip-address of the Linux server where you want to install FST
+- The root password to your server
+- a local computer with working Internet connection
+- a terminal window on your local computer, preferably a Bash shell.
+
+1\. Login to the server from your local machine
+
+Open a terminal window and login using this command:
 
 <pre>
 ssh root@IP-OF-SERVER
 </pre>
 
-If this is your first login, you will see something like this.
+If this is your first login, you should see something like this.
 
 <pre>
 The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
@@ -17,9 +25,10 @@ ECDSA key fingerprint is
 79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
 Are you sure you want to continue connecting (yes/no)?
 </pre>
-Answer yes. You will now connect to the server.
+Answer yes and login.
 
-If you are asked to change the password, do that and save the new one in a safe place.
+When you are asked to change the password, enter a new one.
+Remember to save the new password in a safe place.
 
 2\. Create a new user on the server, called 'fst'
 

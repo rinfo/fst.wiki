@@ -3,53 +3,48 @@ This part describes how to configure secure SSH access to your server. The goal 
 After this part is finished, you should always login as user 'fst' when working on your server.
 
 
-1\. Check your root login
+1\. Check that you can login as root from your local machine
 
 <pre>
-> ssh root@IP-OF-SERVER
+ssh root@IP-OF-SERVER
 </pre>
 
 If this is your first login, you will see something like this.
 
 <pre>
-> The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
-> ECDSA key fingerprint is
-> 79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
-> Are you sure you want to continue connecting (yes/no)?
+The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
+ECDSA key fingerprint is
+79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
+Are you sure you want to continue connecting (yes/no)?
 </pre>
+Answer yes. You will now connect to the server.
 
-Answer yes. Then change your root password.
+If you are asked to change the password, do that and save the new one in a safe place.
 
-
-2\. Create the 'fst' user
-
-Login as root again
-
-<pre>
-> ssh root@IP-OF-SERVER
-</pre>
+2\. Create a new user on the server, called 'fst'
 
 The commands for adding users are slightly different on Ubuntu and CentOS.
-
 <pre>
-> adduser fst; usermod -aG sudo fst  # Ubuntu version
-
-> adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
+adduser fst; usermod -aG sudo fst  # Ubuntu version
+</pre>
+<pre>
+adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
 </pre>
 
-Logout from your server and check that your new user can login
-
+Logout from your server
 <pre>
-> logout
-
-> ssh fst@IP-OF-SERVER
-
+logout
+</pre>
+and check that you can login with your new user
+<pre>
+ssh fst@IP-OF-SERVER
+</pre>
 > logout
 </pre>
 
-3\. Create SSH keys for a more secure login
+3\. Create SSH keys on your local machine 
 
-
+Logging in with SSH keys is much more secure than logging in with passwords.
 First check if you already have SSH keys on your local machine
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
@@ -79,16 +74,13 @@ Now try to log in. You should no longer be asked for a password.
 
 Change configuration file and verify change
 <pre>
-sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
-sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
-sudo grep PermitRootLogin /etc/ssh/sshd_config
-</pre>
-
+> sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
+> sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
+> sudo grep PermitRootLogin /etc/ssh/sshd_config
 Restart SSH and logout
-
 > systemctl reload sshd
 > logout 
-
+</pre>
 
 5\. Check your logins
 

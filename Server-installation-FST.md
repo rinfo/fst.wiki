@@ -1,6 +1,6 @@
-This guide describes how to install FST on a public server. At the end, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate.
+This guide describes how to install FST on a public server. After following the instructions in Part A-E, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate. 
 
-_NOTE! Before installing FST on a public server, you may want to experiment with FST on your local workstation or laptop. We have another guide for that: [[Install on development machine]]._
+For production use, more work is needed. In particular, additional settings must be configured and server security should be more strict. However, that is beyond the scope of this guide.
 
 FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Recommended operating systems are Ubuntu 16.0.4 LST or CentOS 7.2. 
 
@@ -14,4 +14,4 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 - [Part E - Configure webserver and webproxy](https://github.com/rinfo/fst/wiki/Part-E---Configure-webserver-and-webproxy)
 - [Part F - Optional steps after installation](https://github.com/rinfo/fst/wiki/Part-F-Optional-steps-after-installation)
 
-Some details may be different for your environment, but we also found these online installation tutorials useful: [Digital Ocean Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7) and [Digital Ocean CentOS guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04).
+_NOTE! If you just want to experiment with FST on your local workstation or laptop, we have another guide for that: [[Install on development machine]]._

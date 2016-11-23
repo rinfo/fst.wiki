@@ -65,29 +65,35 @@ Logout from your server and check that your new user can login
 > logout
 
 
-3\. Setup password-less login for your new user
+3\. Create SSH keys for a more secure login
 
 
-You may want to create a new SSH key first. Here is how to do that: 
+First check if you already have SSH keys on your local machine
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
+Then create fresh SSH keys for FST. Here is how to do that: 
+
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
+3\. Upload a public SSH key from your local machine to the server.
 
-Choose your SSH key and upload it from your local machine to the server.
-
+Public SSH keys end with '.pub'. 
 
 > ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
+_If you are on Windows, use this:_
 
-You should now be able to log in without password.
+> _cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys_
+
+
+Now try to log in. You should no longer be asked for a password.
 
 
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 
-4\. Finally, disable root login by editing your server's SSH configuration 
+5\. Finally, disable root login by editing your server's SSH configuration 
 
 Change configuration file and verify change
 <pre>

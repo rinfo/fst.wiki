@@ -8,4 +8,4 @@ Select your operating system: [Linux](https://github.com/kamidev/autobuild_fst/w
 
 2\. [Install latest version of FST](https://github.com/rinfo/fst/wiki/Part-C---Install-latest-version-of-FST)
 
-3\. [ Install demo database and run tests](https://github.com/kamidev/autobuild_fst/wiki/Server-installation-FST#part-d---install-demo-database-and-run-tests)
+3\. [ Install demo database and run tests](https://github.com/rinfo/fst/wiki/Part-D---Install-demo-database-and-run-tests)

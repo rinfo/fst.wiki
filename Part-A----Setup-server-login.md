@@ -61,6 +61,8 @@ logout
 4\. Create SSH keys on your local machine 
 
 Logging in with SSH keys is more secure than logging in with passwords.
+
+
 First check if you already have SSH keys on your local machine
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
@@ -69,43 +71,50 @@ Now create fresh SSH keys for FST. Here is how to do that:
 
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
-5\. Upload a public SSH key from your local machine to the server.
+
+5\. Choose a public SSH key and upload it from your local machine to the server.
 
 <pre>
 ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
-<pre
-_If you are on Windows, use this:_
-_cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys_
+
+_If you are on Windows, use this instead:_
+<pre>
+cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys
 </pre>
 
-Now login again.
+6\. Now chheck if you can login without a password
+
 <pre>
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 You should NOT be asked for a password.
 
-6\. Finally, disable root login by editing your server's SSH configuration 
+7\. If it works, disable root login by editing your server's SSH configuration 
 
 Change configuration file and verify change
 <pre>
-> sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
-> sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
-> sudo grep PermitRootLogin /etc/ssh/sshd_config
+sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
+sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
+sudo grep PermitRootLogin /etc/ssh/sshd_config
+</pre>
 Restart SSH and logout
-> systemctl reload sshd
-> logout 
+<pre>
+systemctl reload sshd
+logout 
 </pre>
 
 5\. Check your logins
 
 Root login is insecure and should be disabled.
 
-<pre>
 This should fail!
-> ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
+<pre>
+ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
+</pre>
 This should work
-> ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
+<pre>
+ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 
 If something goes wrong setting up SSH access, more information can be found here:

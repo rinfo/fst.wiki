@@ -31,19 +31,21 @@ Login as root again
 
 The commands for adding users are slightly different on Ubuntu and CentOS.
 
+<pre>
 > adduser fst; usermod -aG sudo fst  # Ubuntu version
 
 > adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
-
+</pre>
 
 Logout from your server and check that your new user can login
 
+<pre>
 > logout
 
 > ssh fst@IP-OF-SERVER
 
 > logout
-
+</pre>
 
 3\. Create SSH keys for a more secure login
 

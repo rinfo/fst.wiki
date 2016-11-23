@@ -92,14 +92,14 @@ Restart SSH and logout
 
 5\. Check your logins
 
+<pre>
 This should fail!
-
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 
 This should work
 
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
-
+</pre>
 
 Allowing root login is insecure. Using a dedicated user is safer. If something goes wrong setting up SSH access, more information can be found here:
 

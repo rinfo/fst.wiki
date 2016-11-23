@@ -122,11 +122,16 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 
 ### Part B - Install server prerequisites###
 
-**In part A, you created the 'fst' user. From now on, always log in to your server as 'fst'.**
 
-This part describes how to prepare your Linux server for installing FST. 
-Tested distributions are Ubuntu 16.04 TLS and CentOS 7.2. 
+In the previous part, you created the 'fst' user and gave it secure access your server.
 
+**Always log in to your server as 'fst', never as 'root.**
+
+This part describes how to prepare your Linux server for FST and setup necessary software.
+There are three steps.
+
+
+ 
 
 1\. Install Python 3, virtualenv and virtualenvwrapper
 
@@ -140,7 +145,7 @@ A virtualenv is a Python-specific sandbox for your application dependencies. Ins
 
 > mkvirtualenv fst
 
-3\. How to use your virtualenv
+3\. Learn how to use your virtualenv
 
 Note! The rest of this guide assume that you installed Django and FST inside a virtualenv. 
 Commands from the terminal will not work as expected unless you do.
@@ -170,12 +175,12 @@ You have now installed all prerequisites.
 This may be a good time to backup your server.
 
 
-### Part C - Install latest version of FST ###
+### Part C - Install the latest version of FST ###
 
-**Make sure you are logged in to your server as 'fst'.**
 
 This part describes how to install FST for the first time.
 
+**NOTE! When installing on a server, always log in as the 'fst' user.**
 
 
 1\. Fetch the latest version of FST from Github

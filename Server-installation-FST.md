@@ -2,7 +2,7 @@ This guide describes how to install FST on a public server. At the end, you will
 
 _NOTE! Before installing FST on a public server, you may want to experiment with FST on your local workstation or laptop. We have another guide for that: [[Install on development machine]]._
 
-FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Suggested operating systems are Ubuntu 16.0.4 LST or CentOS 7.2. 
+FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Recommended operating systems are Ubuntu 16.0.4 LST or CentOS 7.2. 
 
 
 ###### CONTENT OF THIS GUIDE ######

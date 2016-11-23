@@ -60,18 +60,19 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 
 Public SSH keys end with '.pub'. 
 
-> ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
-
+<pre>
+ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
+</pre>
+<pre
 _If you are on Windows, use this:_
+_cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys_
+</pre>
 
-> _cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys_
-
-
-Now try to log in. You should no longer be asked for a password.
-
-
-> ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
-
+Now login again.
+<pre>
+ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
+</pre>
+You should NOT be asked for a password.
 
 5\. Finally, disable root login by editing your server's SSH configuration 
 
@@ -87,6 +88,8 @@ Restart SSH and logout
 
 5\. Check your logins
 
+Root login is insecure and should be disabled.
+
 <pre>
 This should fail!
 > ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
@@ -94,7 +97,7 @@ This should work
 > ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 
-Allowing root login is insecure. Using a dedicated user is safer. If something goes wrong setting up SSH access, more information can be found here:
+If something goes wrong setting up SSH access, more information can be found here:
 
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
 

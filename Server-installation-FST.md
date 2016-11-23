@@ -9,58 +9,12 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 
 - [Part A - Setup secure serverlogin](https://github.com/rinfo/fst/wiki/Part-A----Setup-server-login)
 - [Part B - Install server prerequisites](https://github.com/rinfo/fst/wiki/Part-B---Install-server-prerequisites)
-- C [Install latest version of FST](#part-c---install-latest-version-of-fst)
+- [Part C - Install latest version of FST](https://github.com/rinfo/fst/wiki/Part-C---Install-latest-version-of-FST)
 - D [Install demo database and run tests](#part-d---install-demo-database-and-run-tests)
 - E [Configure webserver and webproxy](#part-e---configure-webserver-and-webproxy)
 - F [Optional steps after installation](#part-f---optional-steps-after-installation)
 
 Some details may be different for your environment, but we also found these online installation tutorials useful: [Digital Ocean Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7) and [Digital Ocean CentOS guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04).
-
-
-
-
-###Part C - Install latest version of FST ###
-
-This part describes how to install FST for the first time.
-
-**NOTE! When installing on a server, always log in as the 'fst' user.**
-
-
-1\. Fetch the latest version of FST from Github
-
-_Currently the latest version is the develop branch. This will change in later versions of this document._
-
-> export FST_REPO=https://github.com/rinfo/fst.git
-
-> git clone $FST_REPO fst
-
-> cd fst
-
-> git checkout develop  
-
-2\. Install dependencies.
-
-NOTE! Always work inside a Python virtualenv.
-
-> workon fst   # Activate virtualenv 'fst'
-
-> pip install -r requirements.txt
-
-3\. Apply a patch that improves a few Swedish translations
-
-> cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/.virtualenvs/fst/lib/python3.5/site-packages/django/contrib/admin/locale/sv
-
-4\. Make sure Django is installed
-
-> python manage.py
-
-This will display a list of Django admin commands.
-
-5\. Run simple test suite. 
-
-> python manage.py test
-
-All tests should pass.
 
 
 ### Part D - Install demo database and run tests ###

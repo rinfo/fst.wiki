@@ -1,0 +1,48 @@
+In the previous part, you created the 'fst' user and gave it secure access your server.
+
+**Always log in to your server as 'fst', never as 'root.**
+
+This part describes how to prepare your Linux server for FST and setup necessary software.
+There are three steps.
+
+
+1\. Install Python 3, virtualenv and virtualenvwrapper
+
+If your server is running Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
+For CentOS, follow [this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2) instead.
+
+2\. Create a virtualenv for FST named 'fst'.
+
+
+A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is highly recommended for Python applications. 
+
+> mkvirtualenv fst
+
+3\. Learn how to use your virtualenv
+
+Note! The rest of this guide assume that you installed Django and FST inside a virtualenv. 
+Commands from the terminal will not work as expected unless you do.
+
+Type 'workon NAME_OF_ENV' in the terminal to enter your virtualenv.
+Your app will now use a separate python with it's own libraries.
+The prompt automatically changes to display the name of the virtualenv. 
+
+
+> [fst@fst-server ~]$ workon fst
+
+> (fst) [fst@fst-server ~]$ python
+
+> Python 3.5.2 
+
+
+Type 'deactivate' to exit your virtualenv.
+
+> (fst) [fst@fst-server ~]$ deactivate
+
+> [fst@fst-server ~]$ python
+
+> Python 2.7.5
+
+
+You have now installed all prerequisites. 
+This may be a good time to backup your server.

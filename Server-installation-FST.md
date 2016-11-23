@@ -1,8 +1,8 @@
-This guide describes how to install FST on a public server. After following the instructions in Part A-E, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate. 
-
-For production use, more work is needed. In particular, additional settings must be configured and server security should be more strict. However, that is beyond the scope of this guide.
-
 FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Recommended operating systems are Ubuntu 16.0.4 LST or CentOS 7.2. 
+
+This guide describes how to install FST on a public server. You will get a working installation of FST with a small demo database. The goal is to be able to experiment and evaluate.
+
+Note that production use is beyond the scope of this guide. For that, some additional configuration is needed and server security should be increased.
 
 
 ###### CONTENT OF THIS GUIDE ######
@@ -14,4 +14,4 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 - [Part E - Configure webserver and webproxy](https://github.com/rinfo/fst/wiki/Part-E---Configure-webserver-and-webproxy)
 - [Part F - Optional steps after installation](https://github.com/rinfo/fst/wiki/Part-F-Optional-steps-after-installation)
 
-_NOTE! If you just want to experiment with FST on your local workstation or laptop, we have another guide for that: [[Install on development machine]]._
+_If you want to experiment with FST on your local workstation or laptop, we have another guide for that: [[Install on development machine]]._

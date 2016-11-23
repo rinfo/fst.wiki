@@ -39,6 +39,9 @@ and check that you can login with your new user
 <pre>
 ssh fst@IP-OF-SERVER
 </pre>
+
+Logout from the server again.
+<pre>
 > logout
 </pre>
 

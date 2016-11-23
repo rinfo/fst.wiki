@@ -1,13 +1,15 @@
-This part describes how to configure secure SSH access to your server. The goal is to create a new user, 'fst', with all necessary permissions to run FST. Root login will be disabled for security reasons. 
+This part describes how to configure secure SSH access to your server. 
 
-**After this part is finished, you will always login to your server as 'fst'**
+The goal is to create a new user for working with FST. This user will be called 'fst'. Root login will be disabled for security reasons. 
 
-1\. Make sure you have these things before you start
+**After this part is finished, you will always login to your server as the user 'fst'**
+
+0\. Make sure you have a few things before you start
 
 - The ip-address of the Linux server where you want to install FST
-- The root password to your server
-- a local computer with working Internet connection
-- a terminal window on your local computer, preferably a Bash shell.
+- The root password of your server
+- A local computer with working Internet connection
+- A terminal program on your local computer (preferably a Bash shell)
 
 1\. Login to the server from your local machine
 
@@ -27,7 +29,7 @@ Are you sure you want to continue connecting (yes/no)?
 </pre>
 Answer yes and login.
 
-When you are asked to change the password, enter a new one.
+When asked to change the password, enter a new one.
 Remember to save the new password in a safe place.
 
 2\. Create a new user on the server, called 'fst'
@@ -44,28 +46,30 @@ Logout from your server
 <pre>
 logout
 </pre>
-and check that you can login with your new user
+
+3\. check that you can login as your new user
+
 <pre>
 ssh fst@IP-OF-SERVER
 </pre>
 
-Logout from the server again.
+If it works, logout from the server again.
 <pre>
 logout
 </pre>
 
-3\. Create SSH keys on your local machine 
+4\. Create SSH keys on your local machine 
 
-Logging in with SSH keys is much more secure than logging in with passwords.
+Logging in with SSH keys is more secure than logging in with passwords.
 First check if you already have SSH keys on your local machine
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
-Then create fresh SSH keys for FST. Here is how to do that: 
+Now create fresh SSH keys for FST. Here is how to do that: 
 
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
-3\. Upload a public SSH key from your local machine to the server.
+5\. Upload a public SSH key from your local machine to the server.
 
 <pre>
 ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
@@ -81,7 +85,7 @@ ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 You should NOT be asked for a password.
 
-5\. Finally, disable root login by editing your server's SSH configuration 
+6\. Finally, disable root login by editing your server's SSH configuration 
 
 Change configuration file and verify change
 <pre>

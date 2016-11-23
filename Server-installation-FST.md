@@ -12,17 +12,6 @@ FST can be installed on a single Linux server. We suggest virtual machines with 
 - [Part C - Install latest version of FST](https://github.com/rinfo/fst/wiki/Part-C---Install-latest-version-of-FST)
 - [Part D - Install demo database and run tests](https://github.com/rinfo/fst/wiki/Part-D---Install-demo-database-and-run-tests)
 - [Part E - Configure webserver and webproxy](https://github.com/rinfo/fst/wiki/Part-E---Configure-webserver-and-webproxy)
-- F [Optional steps after installation](#part-f---optional-steps-after-installation)
+- [Part F - Optional steps after installation](https://github.com/rinfo/fst/wiki/Part-F-Optional-steps-after-installation)
 
 Some details may be different for your environment, but we also found these online installation tutorials useful: [Digital Ocean Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7) and [Digital Ocean CentOS guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04).
-
-
-### Part F - Optional steps after installation ###
-
-[[Optional steps after installation]]
-
-It’s easiest to get FST up and running before performing any of these additional steps.
-
-
-
-

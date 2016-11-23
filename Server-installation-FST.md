@@ -219,7 +219,12 @@ All tests should pass.
 
 ### Part D - Install demo database and run tests ###
 
-1\. Install FST demo database
+This part describes how to setup a demo database and run some tests.
+FST should already be installed.
+
+**NOTE! When working on a server, always log in as the 'fst' user.**
+
+1\. Install FST demo database (or start over if it already exists)
 
 > cd ~/fst; workon fst
 
@@ -245,7 +250,9 @@ You should see something like this...
 
 
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. 
-On a server, you will see an error message containing this phrase:
+
+On local development machine, you should now see a login screen. 
+On a server, you will probably get an error message containing this phrase:
 
 > You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
 
@@ -275,6 +282,7 @@ If you make changes and don't want to keep them, just reset the demo database.
 > ./deploy/reset_testdb.sh
 
 See [[ Database administration ]] for more details about the database.
+
 
 ### Part E - Configure webserver and webproxy ###
 

@@ -120,7 +120,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-cento
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
 
-### Part B - Install server prerequisites###
+### Part B - Install server prerequisites ###
 
 
 In the previous part, you created the 'fst' user and gave it secure access your server.
@@ -173,7 +173,7 @@ You have now installed all prerequisites.
 This may be a good time to backup your server.
 
 
-### Part C - Install latest version of FST###
+###Part C - Install latest version of FST ###
 
 This part describes how to install FST for the first time.
 

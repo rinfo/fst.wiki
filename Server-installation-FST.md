@@ -287,16 +287,20 @@ See [[ Database administration ]] for more details about the database.
 ### Part E - Configure webserver and webproxy ###
 
 
+In the previous part, we did everything necessary to run FST as a developer. 
+This part describes how to configure your server for running FSF as a service on the Internet.
+
+First, we use an application server called Gunicorn to serve web pages on an internal port. Then, we create a system service to keep FST running even if the server reboots. Finally, we configure nginx to make FST available via port 80 on the public Internet.
+
 1\. Try running FST with production server Gunicorn
 
 Gunicorn is a production webserver that works well with Django.
 
 > gunicorn --bind IP-OF-YOUR-SERVER:8000 fst_web.wsgi:application
 
-Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser and login as ’admin’.
-If everything looks good, then hit crtl-C and return to the terminal.
+This should run without error messages.
 
-2\. Create systemd file to run FST as a service
+2\. Create a systemd file to run FST as a service
  
 Copy the default version of this file to the right place
 > cd ~/fst/
@@ -312,12 +316,13 @@ Start this service. Also make it restart at boot.
 
 > sudo systemctl enable gunicorn
 
-Now FST is running but not yet visible on the Internet.
 
+Now FST is running but not yet visible on the Internet!
 
-The file ”/etc/nginx/nginx.conf” can be used to configure external web traffic. 
 
 3\. Replace default nginx configuration with FST-specific file
+
+The file ”/etc/nginx/nginx.conf” is used to configure external web traffic. 
 
 > cd ~/fst
 

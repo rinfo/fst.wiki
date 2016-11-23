@@ -131,8 +131,6 @@ This part describes how to prepare your Linux server for FST and setup necessary
 There are three steps.
 
 
- 
-
 1\. Install Python 3, virtualenv and virtualenvwrapper
 
 If your server is running Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
@@ -175,8 +173,7 @@ You have now installed all prerequisites.
 This may be a good time to backup your server.
 
 
-### Part C - Install the latest version of FST ###
-
+### Part C - Install latest version of FST###
 
 This part describes how to install FST for the first time.
 
@@ -197,8 +194,7 @@ _Currently the latest version is the develop branch. This will change in later v
 
 2\. Install dependencies.
 
-NOTE! This must be done inside a Python virtualenv.
-
+NOTE! Always work inside a Python virtualenv.
 
 > workon fst   # Activate virtualenv 'fst'
 

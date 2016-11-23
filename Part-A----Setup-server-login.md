@@ -42,7 +42,7 @@ ssh fst@IP-OF-SERVER
 
 Logout from the server again.
 <pre>
-> logout
+logout
 </pre>
 
 3\. Create SSH keys on your local machine 
@@ -57,8 +57,6 @@ Then create fresh SSH keys for FST. Here is how to do that:
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 3\. Upload a public SSH key from your local machine to the server.
-
-Public SSH keys end with '.pub'. 
 
 <pre>
 ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER

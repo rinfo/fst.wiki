@@ -1,182 +1,22 @@
 This guide describes how to install FST on a public server. At the end, you will have a working installation with a small demo database. The goal is to be able to experiment and evaluate.
 
-_NOTE! Before installing FST on a public server, you may want to experiment with FST on a local workstation or laptop. The guide [[Install on development machine]] describes how you do that._
+_NOTE! Before installing FST on a public server, you may want to experiment with FST on your local workstation or laptop. We have another guide for that: [[Install on development machine]]._
+
+FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Suggested operating systems are Ubuntu 16.0.4 LST or CentOS 7.2. 
 
 
 ###### CONTENT OF THIS GUIDE ######
 
--  Intro
-- A [Setup server login](#part-a---setup-server-login)
-- B [Install server prerequisites](#part-b---install-server-prerequisites)
+- [Part A - Setup secure serverlogin](https://github.com/rinfo/fst/wiki/Part-A----Setup-server-login)
+- [Part B - Install server prerequisites](https://github.com/rinfo/fst/wiki/Part-B---Install-server-prerequisites)
 - C [Install latest version of FST](#part-c---install-latest-version-of-fst)
 - D [Install demo database and run tests](#part-d---install-demo-database-and-run-tests)
 - E [Configure webserver and webproxy](#part-e---configure-webserver-and-webproxy)
 - F [Optional steps after installation](#part-f---optional-steps-after-installation)
 
+Some details may be different for your environment, but we also found these online installation tutorials useful: [Digital Ocean Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7) and [Digital Ocean CentOS guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04).
 
-### Intro ###
 
-FST can be installed on a single Linux server. We suggest virtual machines with at least 512 MB RAM and 20 GB disk. Tested operating systems are Ubuntu 16.0.4 LST and CentOS 7.2. 
-
-We found these online installation tutorials useful during the initial testing: [Digital Ocean Ubuntu guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-centos-7) and [Digital Ocean CentOS guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04).
-
-
-### Part A - Setup server login###
-
-
-This part describes how to configure secure SSH access to our server. The goal is to create a new user, 'fst', with all necessary permissions to run FST. Root login will be disabled for security reasons. 
-
-After this part is finished, you should always login as user 'fst' when working on your server.
-
-
-1\. Check your root login
-
-> ssh root@IP-OF-SERVER
-
-If this is your first login, you will see something like this.
-
-> The authenticity of host '123.123.123.123 (123.123.123.123)' can't be established.
-> ECDSA key fingerprint is
-> 79:95:46:37:11:8e:86:54:36:38:bb:3c:fa:c0.
-> Are you sure you want to continue connecting (yes/no)?
-
-Answer yes. Then change your root password.
-
-
-2\. Create the 'fst' user
-
-Login as root again
-
-> ssh root@IP-OF-SERVER
-
-The commands for adding users are slightly different on Ubuntu and CentOS.
-
-> adduser fst; usermod -aG sudo fst  # Ubuntu version
-
-> adduser fst; passwd fst; gpasswd -a fst wheel  # CentOS version 
-
-
-Logout from your server and check that your new user can login
-
-> logout
-
-> ssh fst@IP-OF-SERVER
-
-> logout
-
-
-3\. Create SSH keys for a more secure login
-
-
-First check if you already have SSH keys on your local machine
-
-https://help.github.com/articles/checking-for-existing-ssh-keys/
-
-Then create fresh SSH keys for FST. Here is how to do that: 
-
-https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
-
-3\. Upload a public SSH key from your local machine to the server.
-
-Public SSH keys end with '.pub'. 
-
-> ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
-
-_If you are on Windows, use this:_
-
-> _cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys_
-
-
-Now try to log in. You should no longer be asked for a password.
-
-
-> ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
-
-
-5\. Finally, disable root login by editing your server's SSH configuration 
-
-Change configuration file and verify change
-<pre>
-sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
-sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
-sudo grep PermitRootLogin /etc/ssh/sshd_config
-</pre>
-
-Restart SSH and logout
-
-> systemctl reload sshd
-> logout 
-
-
-5\. Check your logins
-
-This should fail!
-
-> ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
-
-This should work
-
-> ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
-
-
-Allowing root login is insecure. Using a dedicated user is safer. If something goes wrong setting up SSH access, more information can be found here:
-
-https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
-
-https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
-
-
-### Part B - Install server prerequisites ###
-
-
-In the previous part, you created the 'fst' user and gave it secure access your server.
-
-**Always log in to your server as 'fst', never as 'root.**
-
-This part describes how to prepare your Linux server for FST and setup necessary software.
-There are three steps.
-
-
-1\. Install Python 3, virtualenv and virtualenvwrapper
-
-If your server is running Ubuntu, follow [these instructions](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-Ubuntu-16.04-TLS).
-For CentOS, follow [this](https://github.com/rinfo/fst/wiki/Installing-Python-3-on-CentOS-7.2) instead.
-
-2\. Create a virtualenv for FST named 'fst'.
-
-
-A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is highly recommended for Python applications. 
-
-> mkvirtualenv fst
-
-3\. Learn how to use your virtualenv
-
-Note! The rest of this guide assume that you installed Django and FST inside a virtualenv. 
-Commands from the terminal will not work as expected unless you do.
-
-Type 'workon NAME_OF_ENV' in the terminal to enter your virtualenv.
-Your app will now use a separate python with it's own libraries.
-The prompt automatically changes to display the name of the virtualenv. 
-
-
-> [fst@fst-server ~]$ workon fst
-
-> (fst) [fst@fst-server ~]$ python
-
-> Python 3.5.2 
-
-
-Type 'deactivate' to exit your virtualenv.
-
-> (fst) [fst@fst-server ~]$ deactivate
-
-> [fst@fst-server ~]$ python
-
-> Python 2.7.5
-
-
-You have now installed all prerequisites. 
-This may be a good time to backup your server.
 
 
 ###Part C - Install latest version of FST ###

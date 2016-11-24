@@ -11,6 +11,8 @@ The goal is to create a new user for working with FST. This user will be called 
 - A local computer with working Internet connection
 - A terminal program on your local computer (preferably a Bash shell)
 
+_For Mac and Linux users, Bash shell is available by default. Windows users should install Git for Windows: https://git-for-windows.github.io/. This program is sometimes called GitBash._ 
+
 1\. Login to the server from your local machine
 
 Open a terminal window and login using this command:

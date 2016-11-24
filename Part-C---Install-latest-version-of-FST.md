@@ -30,7 +30,7 @@ cp -r deploy/dj10_translation_fix/LC_MESSAGES/ /home/fst/.virtualenvs/fst/lib/py
 
 4\. Make sure Django is installed
 
-<pre
+<pre>
 python manage.py
 </pre>
 This will display a list of Django admin commands.
@@ -40,4 +40,5 @@ This will display a list of Django admin commands.
 <pre>
 python manage.py test
 </pre>
+
 All tests should pass.

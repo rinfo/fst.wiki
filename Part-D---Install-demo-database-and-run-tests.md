@@ -37,7 +37,7 @@ If you are on a server, you will probably get an error message containing this p
 You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
 </pre>
 Fix this error by adding server IP-address to the right config file.
-<pre
+<pre>
 vi fst_web/demo_settings.py
 </pre>
 find this commented line: 

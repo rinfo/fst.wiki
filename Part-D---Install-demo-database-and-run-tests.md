@@ -5,59 +5,61 @@ FST should already be installed.
 
 1\. Install FST demo database (or start over if it already exists)
 
-> cd ~/fst; workon fst
-
-> ./deploy/reset_testdb.sh
+<pre>
+cd ~/fst; workon fst
+./deploy/reset_testdb.sh
+</pre>
 
 There should be no error messages. 
 
 2\. Try running FST with development webserver
 
-> python manage.py runserver IP-OF-YOUR-SERVER:8000
+<pre>
+python manage.py runserver IP-OF-YOUR-SERVER:8000
+</pre>
 
 You should see something like this...
 
-> Performing system checks...
-
-> System check identified no issues (0 silenced).
-
-> November 02, 2016 - 13:36:00
-
-> Django version 1.10.2, using settings 'fst_web.settings'
-
-> Starting development server at IP-OF-YOUR-SERVER:8000/
-
+<pre>
+Performing system checks...
+System check identified no issues (0 silenced).
+November 02, 2016 - 13:36:00
+Django version 1.10.2, using settings 'fst_web.settings'
+Starting development server at IP-OF-YOUR-SERVER:8000/
+</pre>
 
 Open ”http://IP-OF-YOUR-SERVER:8000” with a web browser. 
 
-On local development machine, you should now see a login screen. 
-On a server, you will probably get an error message containing this phrase:
+If you are on a local machine, you should see a login screen. 
+If you are on a server, you will probably get an error message containing this phrase:
 
-> You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
-
-Exit development server by pressing Ctrl-C.
-
-3\. Enable FST to run by adding your IP-address to the right config file.
-
-> vi fst_web/demo_settings.py
-
+<pre>
+You may need to add IP-OF-YOUR-SERVER to ALLOWED_HOSTS.
+</pre>
+Fix this error by adding server IP-address to the right config file.
+<pre
+vi fst_web/demo_settings.py
+</pre>
 find this commented line: 
-
+<pre>
     # ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'xxx.xx.xx.xxx']
-
+</pre>
 uncomment it and change it to this:
-
+<pre>
     ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'YOUR-IP-ADDRESS']
+</pre>
+Now run the development server again.
+<pre>
+python manage.py runserver IP-OF-YOUR-SERVER:8000
+</pre>
 
-Then run the development server again.
-
-> python manage.py runserver IP-OF-YOUR-SERVER:8000
-
-You should now see a login screen and no error messages.
+You should now see the login screen and no error messages.
 
 If you want to play around with FST, do so. 
-If you make changes and don't want to keep them, just reset the demo database. 
+If you make changes you don't want to keep, just reset the demo database. 
 
-> ./deploy/reset_testdb.sh
+<pre>
+./deploy/reset_testdb.sh
+</pre>
 
 See [[ Database administration ]] for more details about the database.

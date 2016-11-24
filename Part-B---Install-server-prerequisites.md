@@ -12,6 +12,8 @@ For CentOS, follow [this](https://github.com/rinfo/fst/wiki/Installing-Python-3-
 
 A virtualenv is a Python-specific sandbox for your application dependencies. Installing inside a virtualenv is highly recommended for Python applications. 
 
+This command creates a virtualenv called 'fst':
+
 <pre>
 mkvirtualenv fst
 </pre>

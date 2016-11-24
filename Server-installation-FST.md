@@ -14,4 +14,4 @@ Note that production use is beyond the scope of this guide. For that, some addit
 - [Part E - Configure webserver and webproxy](https://github.com/rinfo/fst/wiki/Part-E---Configure-webserver-and-webproxy)
 - [Part F - Optional steps after installation](https://github.com/rinfo/fst/wiki/Part-F-Optional-steps-after-installation)
 
-_If you want to experiment with FST on your local workstation or laptop, we have another guide for that: [[Install on development machine]]._
+_If you just want to experiment with FST on your local workstation or laptop, we have another guide for that: [[Install on development machine]]._

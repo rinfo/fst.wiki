@@ -15,7 +15,8 @@ _For Mac and Linux users, Bash shell is available by default. Windows users shou
 
 1\. Login to the server from your local machine
 
-Open a terminal window and login using this command:
+Open a terminal window.
+Then login using this command (change IP-OF-SERVER to the real number):
 
 <pre>
 ssh root@IP-OF-SERVER
@@ -51,6 +52,8 @@ logout
 
 3\. check that you can login as your new user
 
+Open a terminal window on your own machine and login.
+
 <pre>
 ssh fst@IP-OF-SERVER
 </pre>
@@ -62,19 +65,20 @@ logout
 
 4\. Create SSH keys on your local machine 
 
-Logging in with SSH keys is more secure than logging in with passwords.
+Logging in with SSH keys is more secure than passwords.
 
-
-First check if you already have SSH keys on your local machine
+First check if you already have SSH keys on your local machine.
 
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
-Now create fresh SSH keys for FST. Here is how to do that: 
+It is ususally best to create fresh SSH keys for FST. Here is how to do that: 
 
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 
-5\. Choose a public SSH key and upload it from your local machine to the server.
+5\. Choose your public SSH key and upload it from your local machine to the server.
+
+Remember to replace YOUR_SSH_KEY and IP-OF-SERVER with the real values.
 
 <pre>
 ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
@@ -94,7 +98,7 @@ You should NOT be asked for a password.
 
 7\. If it works, disable root login by editing your server's SSH configuration 
 
-Change configuration file and verify change
+Change this configuration file on the server and verify change
 <pre>
 sudo sed -i 's/^#PermitRootLogin no/PermitRootLogin no/' /etc/ssh/sshd_config
 sudo sed -i 's/^PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
@@ -106,7 +110,7 @@ systemctl reload sshd
 logout 
 </pre>
 
-5\. Check your logins
+5\. Check that your logins work as expected
 
 Root login is insecure and should be disabled. This should fail!
 <pre>

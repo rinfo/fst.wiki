@@ -83,7 +83,7 @@ _If you are on Windows, use this instead:_
 cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys
 </pre>
 
-6\. Now chheck if you can login without a password
+6\. Now check if you can login without a password
 
 <pre>
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER

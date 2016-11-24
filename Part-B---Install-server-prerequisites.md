@@ -18,11 +18,11 @@ mkvirtualenv fst
 
 3\. Finally, learn how to use your virtualenv
 
-Note! The rest of this guide assume that you installed Django and FST inside a virtualenv. 
-Commands from the terminal will not work as expected unless you do.
+Note! FST should always be installed inside a virtualenv. 
+Commands from the terminal will not work as expected unless it is.
 
-Type 'workon NAME_OF_ENV' in the terminal to enter your virtualenv.
-Your app will now use a separate python with it's own libraries.
+Type 'workon fst' in your terminal to enter the 'fst' virtualenv.
+Your are now using a sandboxed version of python with it's own libraries.
 The prompt automatically changes to display the name of the virtualenv. 
 
 <pre>

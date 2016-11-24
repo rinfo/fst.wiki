@@ -38,4 +38,4 @@ Type 'deactivate' to exit your virtualenv.
 </pre>
 
 You have now installed all prerequisites. 
-This may be a good time to backup your server.
+This may be a good time to take a backup.

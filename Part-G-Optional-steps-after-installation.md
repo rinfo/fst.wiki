@@ -1,10 +1,9 @@
-*Note! There is currently no detailed documentation for production use.*
-
 This part describes two things you may want to do after playing around with a demo server. 
 For production use they are necessary. 
 
+Make sure that you already have a working installation of FST before doing any of this.
 
-_Note that it’s easiest to install FST and get it up and running before doing any of this._
+*Note! There is currently no detailed documentation for production use.*
 
 
 ##1. Use your own domain name instead of IP address##

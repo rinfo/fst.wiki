@@ -14,14 +14,16 @@ Find this part:
 
     server {
             listen 80;
-            server_name YOUR-IP_ADDRESS;
+            server_name YOUR_DOMAIN;
 
 
-Replace YOUR_IP_ADDRESS with your domain name, save the file and restart nginx.
+Replace YOUR_DOMAIN with your domain name, save the file and restart nginx.
 
-_Note! The DNS information for your domain must be setup correctly.
+
+_Note! The DNS information must be setup correctly for this to work at all.
 The exact steps for this depends on who manages your domains. 
-But here is one example of a DNS setup procedure:_
+
+Here is one typical example of what managing DNS looks like:_
  
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 

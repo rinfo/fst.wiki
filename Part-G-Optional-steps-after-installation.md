@@ -1,7 +1,7 @@
 This part describes things you probably want to do after running a demo server for a while. 
 For a production server, these are all necessary. 
 
-_Note. It’s probably easiest to install FST and get it up and running before doing any of this._
+_Note that it’s easiest to install FST and get it up and running before doing any of this._
 
 
 ##1. Use your own domain name instead of IP address##
@@ -20,10 +20,10 @@ Find this part:
 Replace YOUR_DOMAIN with your domain name, save the file and restart nginx.
 
 
-_Note! The DNS information must be setup correctly for this to work at all.
-The exact steps for this depends on who manages your domains. 
-
-Here is one typical example of what managing DNS looks like:_
+Note! The DNS information must be setup correctly for this to work at all.
+ 
+_The exact steps for your domains are probably different. 
+But here is one typical example of how managing DNS works.:_
  
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 

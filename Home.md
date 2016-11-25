@@ -26,3 +26,5 @@ _Note! The current release of FST does not have detailed documentation for produ
 [[Database administration]]
 
 [[Configuration files]]
+
+Anyone with an active interest in FST can fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/).

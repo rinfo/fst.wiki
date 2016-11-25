@@ -63,6 +63,8 @@ http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-k
 
 [Installing firewall and timeserver](https://github.com/rinfo/fst/wiki/Installing-firewall-and-timeserver)
 
-## More information##
+## More security resources##
 
+Overview of Django security: https://docs.djangoproject.com/en/1.10/topics/security/
 
+Lots of security tutorials for Centos and Ubuntu: https://www.digitalocean.com/community/tutorials?q=security

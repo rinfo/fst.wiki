@@ -31,12 +31,3 @@ The exact steps for this depends on who manages your domains and certificates.
 But here is one example using free certificates from Let's Encrypt on Digital Ocean._
 
 _https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
-
-
-
-3\. Improve security
-
-Some notes are now on separate page [[Installing firewall and timeserver]].
-
-
-

@@ -1,6 +1,10 @@
-It’s easiest to get FST up and running before performing any of these additional steps.
+This part describes things you probably want to do after running a demo server for a while. 
+For a production server, these are all necessary. 
 
-1\. Use your own domain name instead of IP address
+_Note. It’s probably easiest to install FST and get it up and running before doing any of this._
+
+
+##1. Use your own domain name instead of IP address##
 
 Edit your nginx configuration
 > sudo vi /etc/nginx/nginx.conf
@@ -22,12 +26,13 @@ But here is one example of a DNS setup procedure:_
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
 
-2\. Use HTTPS
+##2. Use HTTPS##
 
-In production, you must use https for secure publication of your FST feeds.
+In production, you MUST use https to for safe publication of your newsfeeds.
  
 _Note! You should own your domain name and have a matching SSL certificate. 
 The exact steps for this depends on who manages your domains and certificates. 
 But here is one example using free certificates from Let's Encrypt on Digital Ocean._
 
 _https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
+

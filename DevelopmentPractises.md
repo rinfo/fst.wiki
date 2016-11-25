@@ -8,15 +8,13 @@ It's a good idea to check your code with flake8 ([[https://pypi.python.org/pypi/
 
 ### Workflow
 
-FST use Git for version control. Work on the next release takes place on the `develop` branch. Official releases live on the  `master` branch. These branches are built nightly on Travis CI. Code on these branches should pass all automated tests. 
+FST use Git for version control. 
 
-New features are worked on in feature branches. Such branches will either be merged with develop or abandoned. They are not guaranteed to be stable and should be shortlived.
+Ongoing work takes place on the `develop` branch and official releases are merged into the `master` branch. These branches are built nightly on Travis CI and should always pass automated tests. New features are worked on in feature branches. Such branches are shortlived and should either be merged into develop or abandoned.
 
-Anyone with an active interest in FST should fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/).
+This is the default setup used by [Git Flow](https://github.com/nvie/gitflow), which we use for development. Gitflow is not a requirement, it was just a tool to make our preferred kind of workflow easier.
 
-Contributors are encouraged to fork FST and  
-
-This is the default setup used by [Git Flow](https://github.com/nvie/gitflow), which we use for development. Gitflow is not a requirement, it's just a simple tool to make the preferred kind of workflow easier.
+Anyone with an active interest in FST can fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/).
 
 ### Release Names (Tags)
 

@@ -38,4 +38,4 @@ For demo installations, this can safely be ignored.
 
 This happens if there is no URL specifying where the feed is published inside the feed itself. This is very valuable information for users of a live public feed. 
 
-For production use, the file "fst/fst_web/templates/atomfeed.xml" should be configured to return a valid URL. However, note that this may have security implications and should be configured with care.
+For production use, the file "fst/fst_web/templates/atomfeed.xml" should be configured to return a valid URL. However, note that this may have security implications. You should choose this URL with care.

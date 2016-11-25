@@ -1,6 +1,6 @@
 This part describes how to make your FST installation more secure.
 
-Below is the bare minimum for a public server.
+The four steps below is the bare minimum for a public server.
 Additional steps may be necessary for your particular server environment. 
 
 

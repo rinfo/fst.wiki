@@ -6,24 +6,24 @@ Additional steps may be necessary for your particular server environment.
 
 ##1. Secure your login##
 
-This was done in the first part of the installation guide. 
+This should already be done, it was covered in the first part of the installation guide. 
+
 Here is a small checklist:
 
 * Do you always login to the server as user 'fst'?
 
-* Can you login as 'fst' without a password?
-
 * Does the 'sudo' command work when you are logged in as 'fst'?
+
+* Can you login as 'fst' without a password?
 
 * Have you disabled root login?
 
-Unless the answer is yes to all of these, go back to [Part A](https://github.com/rinfo/fst/wiki/Part-A----Setup-server-login) and fix it! 
-
+If you have problems with any of these, go back to [Part A](https://github.com/rinfo/fst/wiki/Part-A----Setup-server-login) and fix it! Your server is not secure.
 
 
 ##2. Change Django settings and disable DEBUG mode##
 
-DEBUG mode is valuable for installation and understanding errors. 
+DEBUG mode is very valuable during installation and for debugging errors. 
 But it should always be disabled on a production server.
 
 Login to the server as 'fst'-
@@ -38,7 +38,7 @@ sudo grep "DEBUG =" ~/fst/fst_web/demo_settings.py
 
 ##3. Make your secret key unique##
 
-Your must make your Django secret key unique to make your application more secure.
+Your should make your Django secret key unique to make your application more secure.
 
 FST has a simple, built-in way to do that: 
 
@@ -58,3 +58,11 @@ Read more about why Django's secret key is important here:
 https://docs.djangoproject.com/en/1.8/ref/settings/#secret-key
 
 http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-key
+
+##4. Setup a firewall##
+
+[Installing firewall and timeserver](https://github.com/rinfo/fst/wiki/Installing-firewall-and-timeserver)
+
+## More information##
+
+

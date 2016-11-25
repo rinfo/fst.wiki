@@ -1,5 +1,8 @@
+*Note! There is currently no detailed documentation for production use.*
+
 This part describes two things you may want to do after playing around with a demo server. 
-For production use, they are necessary. 
+For production use they are necessary. 
+
 
 _Note that it’s easiest to install FST and get it up and running before doing any of this._
 

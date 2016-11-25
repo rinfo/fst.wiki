@@ -1,8 +1,8 @@
 ## Code
 
-Follow general [PEP 8](http://www.python.org/dev/peps/pep-0008/) conventions (4 space indent, `CamelCase` classes, `lower_case_with_underscores` for functions, methods and variables, `UPPER_CASE_WITH_UNDERSCORES` for "constants").
+Follow general [PEP 8](http://www.python.org/dev/peps/pep-0008/) conventions: 4 space indent, `CamelCase` classes, `lower_case_with_underscores` for functions, methods and variables, `UPPER_CASE_WITH_UNDERSCORES` for "constants" et cetera.
 
-It's a good idea to check your code with pep8.py ([[https://github.com/jcrocholl/pep8]]) or similar tools.
+It's a good idea to check your code with flake8 ([[https://pypi.python.org/pypi/flake8]]) or similar tools.
 
 ## Version Control
 

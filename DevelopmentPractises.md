@@ -12,7 +12,7 @@ FST use Git for version control.
 
 Ongoing work takes place on the `develop` branch and official releases are merged into the `master` branch. These branches are built nightly on Travis CI and should always pass automated tests. New features are worked on in feature branches. Such branches are shortlived and should either be merged into develop or abandoned.
 
-This is the default setup used by [Git Flow](https://github.com/nvie/gitflow), which we use for development. Gitflow is not a requirement, it was just a tool to make our preferred kind of workflow easier.
+This is the default setup used by [Git Flow](https://github.com/nvie/gitflow), which we use for development. Gitflow is not a requirement, it is just a tool to make our preferred kind of workflow easier.
 
 Anyone with an active interest in FST can fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/).
 

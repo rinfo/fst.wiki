@@ -19,6 +19,8 @@ Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) w
 
 [User guide (in Swedish)](https://github.com/rinfo/fst/blob/develop/doc/anvandarhandledning_fst.pdf)
 
+Anyone with an active interest in FST can fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/).
+
 ##Deployment and customization##
 
 _Note! The current release of FST does not have detailed documentation for production use._
@@ -26,5 +28,3 @@ _Note! The current release of FST does not have detailed documentation for produ
 [[Database administration]]
 
 [[Configuration files]]
-
-Anyone with an active interest in FST can fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/).

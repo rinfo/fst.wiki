@@ -65,6 +65,8 @@ http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-k
 
 ## More security resources##
 
+Django deployment checklist: https://docs.djangoproject.com/en/1.10/howto/deployment/checklist/
+
 Overview of Django security: https://docs.djangoproject.com/en/1.10/topics/security/
 
-Lots of security tutorials for Centos and Ubuntu: https://www.digitalocean.com/community/tutorials?q=security
+Lots of security-oriented server installation tutorials (for Centos and Ubuntu): https://www.digitalocean.com/community/tutorials?q=security

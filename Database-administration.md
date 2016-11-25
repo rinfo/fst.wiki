@@ -15,16 +15,15 @@ There are several subfolders for different kinds of legal documents.
 
 The demo database comes with two users: admin and editor. 
 A handfull of documents have been uploaded.
-Some of them have been published to the newsfeed.
+Some of them have already been published to the newsfeed.
 
 _Note. Passwords are equal to user names out-of-the-box. 
 We strongly recommend changing those passwords!_
 
 ###Resetting the demo database###
 
-A fresh copy of demo data can be found in the folder "fst_web/fs_doc/fixtures". 
-This is the state of the demo database that comes with the current release.
+The deploy script "fst/deploy/reset_testdb.sh" can be used to reset the demo database to it's original state.
 
-The deploy script "fst/deploy/reset_testdb.sh" can be used to reset the database to the original state.
-
+The folder "fst_web/fs_doc/fixtures" contains some files with sample data. 
+In particular, the file "exempeldata.json" is used as a fixture by the unit tests.
  

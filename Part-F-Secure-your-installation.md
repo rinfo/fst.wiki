@@ -59,7 +59,7 @@ https://docs.djangoproject.com/en/1.8/ref/settings/#secret-key
 
 http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-key
 
-##4. Setup a firewall##
+##4. Setup your firewall and timeserver##
 
 [Installing firewall and timeserver](https://github.com/rinfo/fst/wiki/Installing-firewall-and-timeserver)
 

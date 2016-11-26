@@ -1,7 +1,6 @@
+**NOTE! If you are installing on a server, always log in as the 'fst' user.**
+
 This part describes how to install FST for the first time.
-
-**NOTE! When installing on a server, always log in as the 'fst' user.**
-
 
 1\. Fetch the latest version of FST from Github
 

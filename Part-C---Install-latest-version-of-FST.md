@@ -1,4 +1,4 @@
-**NOTE! If you are installing on a server, always log in as the 'fst' user.**
+*NOTE! If you are installing on a server, begin by logging in as the 'fst' user.*
 
 This part describes how to install FST for the first time.
 

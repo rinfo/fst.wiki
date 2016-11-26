@@ -1,15 +1,20 @@
-*NOTE! If you are installing on a server, begin by logging in as the 'fst' user.*
-
 This part describes how to install FST for the first time.
+
+**NOTE! If you are installing on a server, begin by logging in as the 'fst' user.**
+
 
 1\. Fetch the latest version of FST from Github
 
-_Currently the latest version is the develop branch. This will change in later versions of this document._
 
 <pre>
 export FST_REPO=https://github.com/rinfo/fst.git
 git clone $FST_REPO fst
 cd fst
+</pre>
+
+_Currently the latest version is the develop branch. This will change in later versions of this document._
+
+<pre>
 git checkout develop 
 </pre> 
 

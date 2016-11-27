@@ -1,4 +1,4 @@
-This page describes a few things that will make your server more production ready.
+This page describes a few things that will make your server more secure.
 
 ## Firewall and NTP installation instrucktions##
 

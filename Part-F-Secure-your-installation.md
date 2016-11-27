@@ -59,14 +59,14 @@ https://docs.djangoproject.com/en/1.8/ref/settings/#secret-key
 
 http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-key
 
-##4. Setup your firewall and timeserver##
+##4. Setup firewall and timeserver##
 
 [Installing firewall and timeserver](https://github.com/rinfo/fst/wiki/Installing-firewall-and-timeserver)
 
 
 ## Additional security resources##
 
-**Note! The current release of FST does not have detailed documentation for production use.**
+**Note! This release of FST does not have detailed documentation for production use.**
 
 HTTPS is a strict requirement for production use. Anyone installing on a production server should read Django's security documentation carefully. 
 

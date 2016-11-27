@@ -56,7 +56,7 @@ python manage.py runserver IP-OF-YOUR-SERVER:8000
 You should now see the login screen and no error messages.
 
 If you want to play around with FST, do so. 
-If you make changes you don't want to keep, just reset the demo database. 
+If you make changes you don't want to keep, just retore the demo database. 
 
 <pre>
 ./deploy/restore_demo_db.sh

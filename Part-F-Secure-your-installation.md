@@ -1,4 +1,4 @@
-This part describes how to make your demo installation of FST more secure. 
+This part describes how to make FST more secure. 
 Additional actions may be necessary for your particular server environment. 
 
 These four steps outline the bare minimum security for a public demo server.

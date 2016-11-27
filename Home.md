@@ -25,6 +25,8 @@ Anyone with an active interest in FST can fork this project. Here is a Github gu
 
 _Note! The current release of FST does not have detailed documentation for production use._
 
-[[Database administration]]
+[[Atom newsfeed]]
 
 [[Configuration files]]
+
+[[Database administration]]

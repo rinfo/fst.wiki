@@ -1,7 +1,7 @@
-This part describes how to make your FST installation more secure.
+This part describes how to make your demo installation of FST more secure. 
+Additional actions may be necessary for your particular server environment. 
 
-The four steps below is the bare minimum for a public server.
-Additional steps may be necessary for your particular server environment. 
+These four steps outline the bare minimum security for a public demo server.
 
 
 ##1. Secure your login##
@@ -23,8 +23,8 @@ If you have problems with any of these, go back to [Part A](https://github.com/r
 
 ##2. Change Django settings and disable DEBUG mode##
 
-DEBUG mode is very valuable during installation and for debugging errors. 
-But it should always be disabled on a production server.
+DEBUG mode is valuable during installation and for debugging errors. 
+But it should always be disabled on a public server.
 
 Login to the server as 'fst'-
 Change the file 'demo_settings.py' to disable DEBUG
@@ -38,16 +38,16 @@ sudo grep "DEBUG =" ~/fst/fst_web/demo_settings.py
 
 ##3. Make your secret key unique##
 
-Your should make your Django secret key unique to make your application more secure.
+Django has a secret key that must be unique for every installation.
 
-FST has a simple, built-in way to do that: 
+FST gives you a simple, built-in way to do that: 
 
 <pre>
 cd ~/fst
 python manage.py generate_secret_key --replace
 </pre>
 
-Check if it's there:
+Verify that the key was installed:
 <pre>
 cd ~/fst
 python manage.py generate_secret_key
@@ -63,10 +63,18 @@ http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-k
 
 [Installing firewall and timeserver](https://github.com/rinfo/fst/wiki/Installing-firewall-and-timeserver)
 
-## More security resources##
+
+## Additional security resources##
+
+**Note that the current release of FST does not have detailed documentation for production use.**
+
+**In particular, HTTPS is required for production use.**
+
+###Django's security documentation###
 
 Django deployment checklist: https://docs.djangoproject.com/en/1.10/howto/deployment/checklist/
 
 Overview of Django security: https://docs.djangoproject.com/en/1.10/topics/security/
 
-Lots of security-oriented server installation tutorials (for Centos and Ubuntu): https://www.digitalocean.com/community/tutorials?q=security
+###Installation tutorials###
+Some useful tips can be found in these security-oriented server installation tutorials (for Centos and Ubuntu): https://www.digitalocean.com/community/tutorials?q=security

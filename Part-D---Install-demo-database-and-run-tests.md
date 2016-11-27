@@ -7,7 +7,7 @@ FST should already be installed.
 
 <pre>
 cd ~/fst; workon fst
-./deploy/reset_testdb.sh
+./deploy/restore_demo_db.sh
 </pre>
 
 There should be no error messages. 

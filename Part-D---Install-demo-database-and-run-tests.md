@@ -59,7 +59,7 @@ If you want to play around with FST, do so.
 If you make changes you don't want to keep, just reset the demo database. 
 
 <pre>
-./deploy/reset_testdb.sh
+./deploy/restore_demo_db.sh
 </pre>
 
 See [[ Database administration ]] for more details about the database.

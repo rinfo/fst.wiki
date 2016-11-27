@@ -66,9 +66,10 @@ http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-k
 
 ## Additional security resources##
 
-**Note that the current release of FST does not have detailed documentation for production use.**
+**Note! The current release of FST does not have detailed documentation for production use.**
 
-**In particular, HTTPS is required for production use.**
+HTTPS is a strict requirement for production use. Anyone installing on a production server should read Django's security documentation carefully. 
+
 
 ###Django's security documentation###
 

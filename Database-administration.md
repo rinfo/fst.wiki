@@ -22,7 +22,7 @@ We strongly recommend changing those passwords!_
 
 ###Resetting the demo database###
 
-The deploy script "fst/deploy/reset_testdb.sh" can be used to reset the demo database to it's original state.
+The deploy script "fst/deploy/restore_demo_db.sh" can be used to restore the demo database to it's original state.
 
 The folder "fst_web/fs_doc/fixtures" contains some files with sample data. 
 In particular, the file "exempeldata.json" is used as a fixture by the unit tests.

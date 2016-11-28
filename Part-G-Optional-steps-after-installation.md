@@ -8,7 +8,7 @@ After successfully installing a demo server, you may want to experiment with set
 - Make sure you have a working installation of FST before trying any of this.
 - Always backup your configuration files before changing webserver or DNS settings
 
-###1. Access FST via your own domain instead of IP address###
+###1. Access FST via your domain instead of a fixed IP address###
 
 There are many different ways to manage DNS configuration. Find out who is responsible for your domain!
 
@@ -19,7 +19,7 @@ The resulting DNS configuration should look something like this:
 <img src="https://cloud.githubusercontent.com/assets/1655/20665623/a2246a08-b560-11e6-8c68-5203b5b8bf0d.png" width="50%"></img>
 
 
-###2. Setup DNS to use your own domain name instead of IP address###
+###2. Setup DNS to use a domain name instead of IP address###
 
 _Note! Your DNS information must be setup correctly for this to work at all._
 
@@ -54,11 +54,13 @@ Restart nginx to see your changes
 
 In production, you MUST use https to for safe publication of your newsfeeds.
  
-You should control your domain name and have a matching SSL certificate. 
+**You should control your domain name and have a matching SSL certificate. The exact steps for this depends on who manages your domains and certificates.**
 
-_The exact steps for this depends on who manages your domains and certificates. But here is one example using free certificates from Let's Encrypt on Digital Ocean._
+But here is one example using free certificates from Let's Encrypt on Digital Ocean: https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7.
 
-_https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
+After running through that example the nginx configuration files will look something like this: https://github.com/rinfo/fst/tree/develop/deploy/ssh_example/nginx.
+
+Note! You must replace 'example.com' with your own domain everywhere. 
 
 
 

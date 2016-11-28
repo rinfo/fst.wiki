@@ -86,7 +86,7 @@ ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 
 _If you are on Windows, use this instead:_
 <pre>
-cat ~/.ssh/YOUR_SSH_KEY | ssh fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys
+cat ~/.ssh/YOUR_SSH_KEY | ssh -tt fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys"
 </pre>
 
 6\. Now check if you can login without a password

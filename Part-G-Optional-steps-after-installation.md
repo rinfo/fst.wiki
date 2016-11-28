@@ -40,14 +40,14 @@ Verify your configuration before restarting nginx
 
     sudo nginx -t
 
-Restart nginx
-
-    sudo systemctl restart nginx
-
 
 Editing nginx configuration can be tricky. This link may be useful: 
 
 https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/
+
+Restart nginx to see your changes
+
+    sudo systemctl restart nginx
 
 
 ###3. Use HTTPS###

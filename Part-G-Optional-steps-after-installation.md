@@ -1,10 +1,10 @@
-This part describes two things you may want to do after playing around with a demo server. 
+*Note! There is currently no support and no detailed documentation for production use.*
+
+This part describes two things you may want to do after successfully installing a demo server. 
 For production use they are necessary. 
 
-Make sure that you already have a working installation of FST before doing any of this.
-
-*Note! There is currently no detailed documentation for production use.*
-
+Make sure that you have a working installation of FST before trying any of this.
+Always backup configuration files before changing webserver or DNS settings!
 
 ##1. Use your own domain name instead of IP address##
 
@@ -20,7 +20,6 @@ Find this part:
 
 
 Replace YOUR_DOMAIN with your domain name, save the file and restart nginx.
-
 
 Note! The DNS information must be setup correctly for this to work at all.
  

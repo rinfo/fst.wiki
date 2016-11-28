@@ -54,9 +54,11 @@ Restart nginx to see your changes
 
 In production, you MUST use https to for safe publication of your newsfeeds.
  
-_Note! You should own your domain name and have a matching SSL certificate. 
-The exact steps for this depends on who manages your domains and certificates. 
-But here is one example using free certificates from Let's Encrypt on Digital Ocean._
+You should control your domain name and have a matching SSL certificate. 
+
+_The exact steps for this depends on who manages your domains and certificates. But here is one example using free certificates from Let's Encrypt on Digital Ocean._
 
 _https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7_
+
+
 

@@ -45,7 +45,7 @@ Restart nginx
     sudo systemctl restart nginx
 
 
-Editing nginx configuration can be tricky. This link is very useful: 
+Editing nginx configuration can be tricky. This link may be useful: 
 
 https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/
 

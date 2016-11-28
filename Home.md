@@ -27,8 +27,12 @@ We have a small page outlining [[Development practises]].
 
 _Note! The current release of FST does not have detailed documentation for production use._
 
+Here are some pages that may be useful.
+
 [[Atom newsfeed]]
 
 [[Configuration files]]
 
 [[Database administration]]
+
+[Some info about DNS and HTTPS](https://github.com/rinfo/fst/wiki/Part-G-Optional-steps-after-installation)

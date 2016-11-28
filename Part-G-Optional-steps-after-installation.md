@@ -1,12 +1,27 @@
-*Note! There is currently no support and no detailed documentation for production use.*
+**For production use of FST, you must use HTTPS and a domain name you control.**
 
-This part describes two things you may want to do after successfully installing a demo server. 
-For production use they are necessary. 
+**Note! There is currently no support and no detailed documentation for production use.**
 
-Make sure that you have a working installation of FST before trying any of this.
-Always backup configuration files before changing webserver or DNS settings!
 
-##1. Use your own domain name instead of IP address##
+After successfully installing a demo server, you may want to experiment with setting up your own domain and configuring HTTPS. 
+
+- Make sure you have a working installation of FST before trying any of this.
+- Always backup your configuration files before changing webserver or DNS settings
+
+##1. Access FST via your own domain instead of IP address##
+
+There are many different ways to manage DNS configuration. Find out who is responsible for your domain!
+
+_Here is a link to a typical configuration procedure: https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
+
+The resulting DNS configuration should look something like this:
+
+<img src="https://cloud.githubusercontent.com/assets/1655/20665623/a2246a08-b560-11e6-8c68-5203b5b8bf0d.png" width="50%"></img>
+
+
+##2. Setup DNS to use your own domain name instead of IP address##
+
+_Note! Your DNS information must be setup correctly for this to work at all._
 
 Edit your nginx configuration
 > sudo vi /etc/nginx/nginx.conf
@@ -19,21 +34,23 @@ Find this part:
             server_name YOUR_DOMAIN;
 
 
-Replace YOUR_DOMAIN with your domain name, save the file and restart nginx.
+Replace YOUR_DOMAIN with your domain name and save the file. 
 
-Note! The DNS information must be setup correctly for this to work at all.
- 
-_The exact steps for your domains are probably different. 
-But here is one typical example of how managing DNS works.:_
- 
-_https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
+Verify your configuration before restarting nginx
 
-Editing nginx configuration can be tricky. This is very useful: 
+    sudo nginx -t
+
+Restart nginx
+
+    sudo systemctl restart nginx
+
+
+Editing nginx configuration can be tricky. This link is very useful: 
 
 https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/
 
 
-##2. Use HTTPS##
+##3. Use HTTPS##
 
 In production, you MUST use https to for safe publication of your newsfeeds.
  

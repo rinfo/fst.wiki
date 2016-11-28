@@ -28,6 +28,10 @@ But here is one typical example of how managing DNS works.:_
  
 _https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 
+Editing nginx configuration can be tricky. This is very useful: 
+
+https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/
+
 
 ##2. Use HTTPS##
 

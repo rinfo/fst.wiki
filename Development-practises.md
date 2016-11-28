@@ -27,7 +27,3 @@ See [Github Help: Dealing with line endings](http://help.github.com/dealing-with
 This means that *Windows* users should have this configured:
 
     $ git config --global core.autocrlf input
-
-It is also recommended that Linux/OS X users have done this:
-
-    $ git config --global core.autocrlf input

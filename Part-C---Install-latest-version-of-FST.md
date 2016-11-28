@@ -10,12 +10,7 @@ This part describes how to install FST for the first time.
 export FST_REPO=https://github.com/rinfo/fst.git
 git clone $FST_REPO fst
 cd fst
-</pre>
-
-_Currently the latest version is the develop branch. This will change in later versions of this document._
-
-<pre>
-git checkout develop 
+git checkout master 
 </pre> 
 
 2\. Install dependencies.

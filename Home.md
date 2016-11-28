@@ -35,4 +35,4 @@ Here are some pages that may be useful.
 
 [[Database administration]]
 
-[Some info about DNS and HTTPS](https://github.com/rinfo/fst/wiki/Part-G-Optional-steps-after-installation)
+[Info about domain names and HTTPS](https://github.com/rinfo/fst/wiki/Part-G-Optional-steps-after-installation)

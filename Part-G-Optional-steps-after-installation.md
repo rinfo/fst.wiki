@@ -8,7 +8,7 @@ After successfully installing a demo server, you may want to experiment with set
 - Make sure you have a working installation of FST before trying any of this.
 - Always backup your configuration files before changing webserver or DNS settings
 
-##1. Access FST via your own domain instead of IP address##
+###1. Access FST via your own domain instead of IP address###
 
 There are many different ways to manage DNS configuration. Find out who is responsible for your domain!
 
@@ -19,7 +19,7 @@ The resulting DNS configuration should look something like this:
 <img src="https://cloud.githubusercontent.com/assets/1655/20665623/a2246a08-b560-11e6-8c68-5203b5b8bf0d.png" width="50%"></img>
 
 
-##2. Setup DNS to use your own domain name instead of IP address##
+###2. Setup DNS to use your own domain name instead of IP address###
 
 _Note! Your DNS information must be setup correctly for this to work at all._
 
@@ -50,7 +50,7 @@ Editing nginx configuration can be tricky. This link is very useful:
 https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/
 
 
-##3. Use HTTPS##
+###3. Use HTTPS###
 
 In production, you MUST use https to for safe publication of your newsfeeds.
  

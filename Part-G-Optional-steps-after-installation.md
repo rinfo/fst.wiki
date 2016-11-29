@@ -10,7 +10,7 @@ After successfully installing a demo server, you may want to experiment with set
 
 ###1. Access FST via your domain instead of a fixed IP address###
 
-There are many different ways to manage DNS configuration. Find out who is responsible for your domain!
+There are many different ways to manage DNS configuration. First of all, you should find out who is responsible for your domain. There are many different ways to manage domains.
 
 _Here is a link to a typical configuration procedure: https://www.digitalocean.com/community/tutorials/how-to-set-up-a-host-name-with-digitalocean_
 

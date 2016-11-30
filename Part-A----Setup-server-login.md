@@ -19,7 +19,7 @@ Make sure you have these things available before you start
 
 _For Mac and Linux users, Bash shell is available by default._ 
 
-_Windows users should install "Git for Windows": https://git-for-windows.github.io/. After installing, reboot your local computer. You can now use "Git for Windows" to open a terminal window. This is how to "open GitBash"._ 
+_Windows users should install "Git for Windows": https://git-for-windows.github.io/. After installing, reboot your local computer. You can now use "Git for Windows" to open a terminal window (sometimes this window is called "GitBash")._ 
 
 1\. Login to the server from your local machine
 

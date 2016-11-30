@@ -97,13 +97,18 @@ _If you are on Windows, use this instead:_
 cat ~/.ssh/YOUR_SSH_KEY | ssh -tt fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys"
 </pre>
 
-6\. Now check if you can login without a password
+6\. Now check if you can login to the server without a password
 
 <pre>
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 You should NOT be asked for a password.
 Make sure this works before continuing with the next step!
+
+Logut from the server
+<pre>
+logout
+</pre>
 
 7\. Login to the server and disable root login by editing your server's SSH configuration 
 

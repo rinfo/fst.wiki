@@ -81,7 +81,7 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 Remember to replace YOUR_SSH_KEY and IP-OF-SERVER with the real values.
 
 <pre>
-ssh-copy-id ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
+ssh-copy-id -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 
 _If you are on Windows, use this instead:_

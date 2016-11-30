@@ -15,7 +15,7 @@ Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) w
 
 [[Install FST on development machine |Install on development machine]]
 
-[[Server installation FST]]
+[[Install FST on server]]
 
 [User guide (in Swedish)](https://github.com/rinfo/fst/blob/develop/doc/anvandarhandledning_fst.pdf)
 

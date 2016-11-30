@@ -110,7 +110,7 @@ Logut from the server
 logout
 </pre>
 
-7\. Login to the server and disable root login by editing your server's SSH configuration 
+7\. Login again and disable root login by editing your server's SSH configuration 
 
 Change this configuration file on the server and verify change
 <pre>
@@ -124,13 +124,13 @@ systemctl reload sshd
 logout 
 </pre>
 
-8\. Check that your logins work as expected
+8\. Check that login from your local machine works as expected
 
 Root login is insecure and should be disabled. This should fail!
 <pre>
 ssh -i YOUR_SSH_KEY root@IP-OF-SERVER
 </pre>
-Always use the 'fst' user to login. This should work.
+Always use the 'fst' user to login. Use SSH key instead of password.
 <pre>
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>

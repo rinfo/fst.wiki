@@ -2,7 +2,7 @@ This part describes how to configure secure SSH access to your server.
 
 We are going to create a new user called 'fst' for working with FST.
 
-_Note! If you have no experience setting up SSH keys from the terminal, these instructions will be hard to follow._
+_Note! If you have no experience setting up SSH keys from the terminal, these instructions may be hard to follow._
 
 **Logging in as 'root' will be disabled for security reasons.**
 **After this part is finished, you should always login to your server as 'fst'.**

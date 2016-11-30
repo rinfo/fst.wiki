@@ -1,17 +1,25 @@
 This part describes how to configure secure SSH access to your server. 
 
-The goal is to create a new user for working with FST. This user will be called 'fst'. Root login will be disabled for security reasons. 
+We are going to create a new user called 'fst' for working with FST.
 
-**After this part is finished, you should always login to your server as the user 'fst'**
+_Note! If you have no experience setting up SSH keys from the terminal, these instructions will be hard to follow._
 
-0\. Make sure you have a few things before you start
+**Logging in as 'root' will be disabled for security reasons.**
+**After this part is finished, you should always login to your server as 'fst'.**
+
+0\. Pre-requisites. 
+
+Make sure you have these things available before you start
 
 - The ip-address of the Linux server where you want to install FST
 - The root password of your server
 - A local computer with working Internet connection
 - A terminal program on your local computer (preferably a Bash shell)
 
-_For Mac and Linux users, Bash shell is available by default. Windows users should install Git for Windows: https://git-for-windows.github.io/. This program is sometimes called GitBash._ 
+
+_For Mac and Linux users, Bash shell is available by default._ 
+
+_Windows users should install "Git for Windows": https://git-for-windows.github.io/. After installing, reboot your local computer. You can now use "Git for Windows" to open a terminal window._ 
 
 1\. Login to the server from your local machine
 
@@ -95,8 +103,9 @@ cat ~/.ssh/YOUR_SSH_KEY | ssh -tt fst@IP-OF-SERVER "mkdir -p ~/.ssh && cat >>  ~
 ssh -i YOUR_SSH_KEY fst@IP-OF-SERVER
 </pre>
 You should NOT be asked for a password.
+Make sure this works before continuing with the next step!
 
-7\. If it works, disable root login by editing your server's SSH configuration 
+7\. Login to the server and disable root login by editing your server's SSH configuration 
 
 Change this configuration file on the server and verify change
 <pre>
@@ -110,7 +119,7 @@ systemctl reload sshd
 logout 
 </pre>
 
-5\. Check that your logins work as expected
+8\. Check that your logins work as expected
 
 Root login is insecure and should be disabled. This should fail!
 <pre>

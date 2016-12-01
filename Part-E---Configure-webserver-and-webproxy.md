@@ -1,4 +1,4 @@
-This part describes how to configure your server for running FSF as a service on the Internet. 
+This part describes how to configure your server for running FST as a service on the Internet. 
 
 First, we use an application server called Gunicorn to serve web pages on an internal port. Then, we create a system service to keep FST running even if the server reboots. Finally, we configure nginx to make FST available via port 80 on the public Internet.
 

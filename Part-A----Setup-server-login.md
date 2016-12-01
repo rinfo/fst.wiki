@@ -110,7 +110,7 @@ Logut from the server
 logout
 </pre>
 
-7\. Login again and disable root login by editing your server's SSH configuration 
+7\. Login to the server as fst. Then disable root login by editing your server's SSH configuration 
 
 Change this configuration file on the server and verify change
 <pre>
@@ -120,7 +120,7 @@ sudo grep PermitRootLogin /etc/ssh/sshd_config
 </pre>
 Restart SSH and logout
 <pre>
-systemctl reload sshd
+sudo systemctl reload sshd
 logout 
 </pre>
 

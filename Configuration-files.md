@@ -3,7 +3,7 @@ _Note! The current release of FST does not have detailed documentation for produ
 ## Demo use ##
 
 The latest version of FST from Github comes pre-configured for demo use.
-The [[installation guide|Server installation FST]] describes all steps necessary to make FST run with the demo database. 
+The [[installation guide|Install FST on server]] describes all steps necessary to make FST run with the demo database. 
 
 The settings files deploy FST for a fictional government agency called "Exempelmyndigheten". These settings files, from the "fst/fst_web" folder, are loaded on startup: 
 

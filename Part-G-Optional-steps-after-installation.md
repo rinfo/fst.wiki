@@ -60,7 +60,4 @@ But here is one example using free certificates from [Let's Encrypt](https://let
 
 After running through that example the nginx configuration files will look something like this: https://github.com/rinfo/fst/tree/develop/deploy/ssh_example/nginx.
 
-Note! You must replace 'example.com' with your own domain everywhere. 
-
-
-
+_Note! You must replace 'example.com' with your own domain everywhere._ 

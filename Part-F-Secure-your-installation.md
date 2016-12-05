@@ -77,6 +77,3 @@ Anyone installing on a production server should read Django's security documenta
 Django deployment checklist: https://docs.djangoproject.com/en/1.10/howto/deployment/checklist/
 
 Overview of Django security: https://docs.djangoproject.com/en/1.10/topics/security/
-
-###Installation tutorials###
-Some useful tips can be found in these security-oriented server installation tutorials (for Centos and Ubuntu): https://www.digitalocean.com/community/tutorials?q=security

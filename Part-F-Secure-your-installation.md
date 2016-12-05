@@ -68,10 +68,11 @@ http://stackoverflow.com/questions/15170637/effects-of-changing-djangos-secret-k
 
 **Note! This release of FST does not have detailed documentation for production use.**
 
-HTTPS is a strict requirement for production use. Anyone installing on a production server should read Django's security documentation carefully. 
-
+HTTPS is a strict security requirement for production use. You must install FST on [it's own domain with a valid HTTPS certificate](https://github.com/rinfo/fst/wiki/Part-G-Optional-steps-after-installation).
 
 ###Django's security documentation###
+
+Anyone installing on a production server should read Django's security documentation carefully. 
 
 Django deployment checklist: https://docs.djangoproject.com/en/1.10/howto/deployment/checklist/
 

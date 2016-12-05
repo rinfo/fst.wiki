@@ -19,7 +19,7 @@ The resulting DNS configuration should look something like this:
 <img src="https://cloud.githubusercontent.com/assets/1655/20898329/3586c794-bb26-11e6-8e4c-77d77d251fdd.png" width="50%"></img>
 
 
-###2. Setup DNS to use a domain name instead of IP address###
+###2. Setup webserver proxy (nginx) to use a domain name instead of IP address###
 
 _Note! Your DNS information must be setup correctly for this to work at all._
 

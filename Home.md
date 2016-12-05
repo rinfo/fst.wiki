@@ -9,9 +9,6 @@ _Note! Parts of the non-technical project documentation of [Rättsinformationspr
 
 ##FST development##
 
-FST is implemented using the web framework [Django](https://www.djangoproject.com/), a proven Open Source framework with a strong community and excellent documentation. 
-
-Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) will help you understand how the code works. In particular, pay attention to the parts about the [Django admin interface](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/).
 
 [[Install FST on development machine |Install on development machine]]
 
@@ -19,7 +16,16 @@ Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) w
 
 [User guide (in Swedish)](https://github.com/rinfo/fst/blob/develop/doc/anvandarhandledning_fst.pdf)
 
-Anyone with an active interest in FST can fork this project. Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/). We have a small page outlining [[Development practises]].
+
+Here is a Github guide describing how you can [create a copy of a project and keep collaborating with the original](https://guides.github.com/activities/forking/). We also have a small page outlining [[Development practises]]. Feel free to fork this project and reuse the source code. 
+
+FST is implemented using the web framework [Django](https://www.djangoproject.com/), a proven Open Source framework with a strong community and excellent documentation. Working through [this tutorial](https://docs.djangoproject.com/en/1.10/intro/) will help you understand how the code works. In particular, pay attention to the parts about the [Django admin interface](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/).
+
+
+##Licence##
+
+FST is Open Source and published under the MIT license. 
+
 
 ##Deployment and customization##
 

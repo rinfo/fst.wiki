@@ -16,7 +16,7 @@ _Here is a link to a typical configuration procedure: https://www.digitalocean.c
 
 The resulting DNS configuration should look something like this:
 
-<img src="https://cloud.githubusercontent.com/assets/1655/20665623/a2246a08-b560-11e6-8c68-5203b5b8bf0d.png" width="50%"></img>
+<img src="https://cloud.githubusercontent.com/assets/1655/20898329/3586c794-bb26-11e6-8e4c-77d77d251fdd.png" width="50%"></img>
 
 
 ###2. Setup DNS to use a domain name instead of IP address###
